@@ -16,7 +16,7 @@
     "start": "node app.js",
     "dev": "npx nodemon app",
     "run": "npx nodemon app",
-    "migrate": "node install/migrate-phase17.js",
+    "migrate": "node install/migrate-all.js",
     "backup": "node scripts/backup-db.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
