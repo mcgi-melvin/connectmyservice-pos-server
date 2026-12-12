@@ -33,3 +33,14 @@ module.exports.resolveFileArray = ( arr, skipFirstData = true ) => {
 
     return output
 }
+
+/**
+ * URL-safe slug from a display name: "Mel's Café #2" -> "mels-cafe-2"
+ */
+module.exports.slugify = ( value ) => String(value || '')
+    .normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/['’]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 50)

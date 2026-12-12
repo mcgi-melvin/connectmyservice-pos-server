@@ -1,20 +1,9 @@
 const ProductModel = require("../core/productModel")
-const ProductPrice = require("./ProductPrice");
 
 class Product extends ProductModel {
     _table = "products"
     _primary_key = "ID"
-
-    loadModel( data = {} ) {
-        for ( let item of Object.entries(data) ) {
-            if( this.attr.includes(item[0]) )
-                this[item[0]] = item[1]
-        }
-    }
-
-    async save() {
-        return await super.save()
-    }
+    _columns = ['ID', 'shop_id', 'barcode', 'name', 'description', 'calories', 'image', 'category_id', 'base_unit', 'allow_decimal', 'cost', 'archived', 'track_stock', 'stock', 'low_stock_threshold', 'pack_size', 'user_id', 'date_created']
 }
 
 module.exports = Product

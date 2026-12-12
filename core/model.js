@@ -1,31 +1,47 @@
 const {query} = require("./db");
 
+/**
+ * Base model.
+ *
+ * Every subclass must list its real table columns in `_columns`.
+ * Only those keys can be loaded from input, written to the DB, or used in WHERE clauses,
+ * because column names are placed directly into SQL (only values use placeholders).
+ */
 class Model {
     _table = ""
-    _primary_key = ""
+    _primary_key = "ID"
+    _columns = []
 
-    loadModel = ( data = {} ) => {
-        for ( let item of Object.entries(data) ) {
-            this[item[0]] = item[1]
+    loadModel( data = {} ) {
+        for ( let [key, value] of Object.entries(data || {}) ) {
+            if( this._columns.includes(key) )
+                this[key] = value
         }
     }
 
     getData() {
-        const
-            newAttributes = {},
-            properties = Object.entries(Object.getOwnPropertyDescriptors(this))
-            .filter(([, desc]) => desc.hasOwnProperty('value') && typeof desc.value !== 'function')
+        const newAttributes = {}
 
-        for ( let property of properties ) {
-            if( property[0].charAt(0) === "_" ) continue
-            if( !property[1].value ) continue
-            newAttributes[property[0]] = property[1].value
+        for ( let column of this._columns ) {
+            if( !Object.prototype.hasOwnProperty.call(this, column) ) continue
+            const value = this[column]
+            if( typeof value === 'function' ) continue
+            if( !value ) continue
+            newAttributes[column] = value
         }
 
         return newAttributes
     }
 
+    _assertColumns( keys ) {
+        for ( let key of keys ) {
+            if( !this._columns.includes(key) )
+                throw new Error(`Invalid column "${key}" for table ${this._table}`)
+        }
+    }
+
     async get( where = {}, isSingle = true ) {
+        this._assertColumns(Object.keys(where))
         const result = await query(`SELECT * FROM ${this._table} WHERE ${Object.keys(where).map(key => `${key}=?`).join(" AND ")} ORDER BY date_created DESC`, Object.values(where))
         if( result ) {
             if( isSingle ) {
@@ -37,16 +53,25 @@ class Model {
         return false
     }
 
-    async getAll() {
-        return await query(`SELECT * FROM ${this._table}`)
+    /**
+     * All rows, optionally filtered (e.g. { shop_id }). Rows from shop-owned tables
+     * should always be read with a shop_id filter.
+     */
+    async getAll( where = {} ) {
+        const keys = Object.keys(where)
+        this._assertColumns(keys)
+        if( !keys.length ) return await query(`SELECT * FROM ${this._table}`)
+        return await query(`SELECT * FROM ${this._table} WHERE ${keys.map(key => `${key}=?`).join(" AND ")}`, Object.values(where))
     }
 
     async save() {
-        return await query(`INSERT INTO ${this._table} (${Object.keys(this.getData()).join(", ")}) VALUES (${Object.keys(this.getData()).map(item => `:${item}`).toString()})`, this.getData())
+        const data = this.getData()
+        return await query(`INSERT INTO ${this._table} (${Object.keys(data).join(", ")}) VALUES (${Object.keys(data).map(item => `:${item}`).toString()})`, data)
     }
 
     async update() {
-        return await query(`UPDATE ${this._table} SET ${Object.keys(this.getData()).filter(item => item !== this._primary_key).map(item => `${item}=:${item}`).toString()} WHERE ${this._primary_key}=:${this._primary_key}`, this.getData())
+        const data = this.getData()
+        return await query(`UPDATE ${this._table} SET ${Object.keys(data).filter(item => item !== this._primary_key).map(item => `${item}=:${item}`).toString()} WHERE ${this._primary_key}=:${this._primary_key}`, data)
     }
 }
 

@@ -1,13 +1,13 @@
 const
-    {verifyAuth} = require("../middleware/user"),
+    {verifyAuth, requireRole} = require("../middleware/user"),
+    {resolveShop, requireShopRole} = require("../middleware/shop"),
     xlsx = require('node-xlsx').default,
     ProductCategory = require("../model/ProductCategory"),
     ProductBrand = require("../model/ProductBrand"),
     {query} = require("../core/db"),
     {readFileSync} = require("fs"),
     Product = require("../model/Product"),
-    ProductPrice = require("../model/ProductPrice"),
-    ProductOption = require("../model/ProductOption").toString(),
+    {validateUnits, saveUnits} = require("../core/units"),
     { resolveFileArray } = require("../core/helper")
 
 const resolveProductArray = ( products ) => {
@@ -56,7 +56,7 @@ module.exports = [
 
             res.send( sql )
         },
-        middlewares: []
+        middlewares: [verifyAuth, requireRole('admin')]
     },
     {
         method: "post",
@@ -72,25 +72,23 @@ module.exports = [
                     model = new Product()
 
                 model.loadModel( product )
+                model.shop_id = req.shop.ID
+                model.user_id = req.user.ID
                 let prod = await model.save()
 
                 if( !prod ) continue
                 prod = prod[0]
 
-                for ( let price_type of ['price', 'price_per_pack'] ) {
-                    let args = { product_id: prod.ID }
-                    if( product[price_type] ) {
-                        args.type = price_type
-                        args.value = product[price_type]
-                        model.__productPrices.loadModel( args )
-                        await model.__productPrices.save()
-                    }
-                }
+                const units = []
+                if( product.price ) units.push({ name: 'Piece', units_per: 1, price: product.price, is_default: true })
+                if( product.price_per_pack ) units.push({ name: 'Pack', units_per: 1, price: product.price_per_pack })
+                const checked = await validateUnits(req.shop.ID, prod, units)
+                if( !checked.error && checked.units.length ) await saveUnits(req.shop.ID, prod.ID, checked.units, req.user.ID)
             }
 
             res.json( products )
         },
-        middlewares: [verifyAuth]
+        middlewares: [verifyAuth, requireRole('admin'), resolveShop, requireShopRole('owner')]
     },
     {
         method: "post",
@@ -106,11 +104,12 @@ module.exports = [
                     category = categories[i]
 
                 model.loadModel( category )
+                model.shop_id = req.shop.ID
                 await model.save()
             }
 
             res.json(categories)
         },
-        middlewares: [verifyAuth]
+        middlewares: [verifyAuth, requireRole('admin'), resolveShop, requireShopRole('owner')]
     }
 ]

@@ -1,9 +1,9 @@
 const Model = require("../core/model");
-const {query} = require("../core/db");
 const UserSession = require("./UserSession");
 
 class User extends Model {
     _table = "users"
+    _columns = ['ID', 'email', 'username', 'password', 'first_name', 'last_name', 'role', 'date_created']
     _sessionClass = new UserSession()
 
     ID = ""
@@ -15,9 +15,15 @@ class User extends Model {
     role = ""
 
     async generateToken() {
-        this._sessionClass.loadModel({ user_id: this.ID })
-        await this._sessionClass.save()
-        this['session'] = await this._sessionClass.get({user_id: this.ID})
+        return await this._sessionClass.create( this.ID )
+    }
+
+    /**
+     * User data that is safe to send to the client (never the password hash)
+     */
+    toPublic() {
+        const { password, ...rest } = this.getData()
+        return rest
     }
 }
 
