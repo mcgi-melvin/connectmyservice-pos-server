@@ -210,6 +210,8 @@ CREATE TABLE IF NOT EXISTS modifier_options (
     group_id BIGINT NOT NULL,
     name VARCHAR(60) NOT NULL,
     price DECIMAL(10,2) NOT NULL DEFAULT 0,
+    max_quantity INT NOT NULL DEFAULT 1, -- how many of this option one item can have (e.g. 3x Extra rice)
+    show_on VARCHAR(10) NOT NULL DEFAULT 'all', -- 'all' products of the group, 'only' / 'except' the ones in modifier_option_products
     is_default TINYINT(1) NOT NULL DEFAULT 0, -- picked in advance
     available TINYINT(1) NOT NULL DEFAULT 1, -- 0 = sold out for now
     sort INT NOT NULL DEFAULT 0,
@@ -229,6 +231,16 @@ CREATE TABLE IF NOT EXISTS product_modifier_groups (
     KEY product_modifier_groups_group (group_id),
     FOREIGN KEY (product_id) REFERENCES products (ID),
     FOREIGN KEY (group_id) REFERENCES modifier_groups (ID)
+);
+
+-- Products an add-on option is limited to ('only') or kept off ('except'), see modifier_options.show_on
+CREATE TABLE IF NOT EXISTS modifier_option_products (
+    option_id BIGINT NOT NULL,
+    product_id VARCHAR(45) NOT NULL,
+    PRIMARY KEY (option_id, product_id),
+    KEY modifier_option_products_product (product_id),
+    FOREIGN KEY (option_id) REFERENCES modifier_options (ID),
+    FOREIGN KEY (product_id) REFERENCES products (ID)
 );
 
 -- Legacy (before phase 6). Kept for history only.
