@@ -8,7 +8,7 @@
 const {query} = require("./db")
 
 const FREE = 'free'
-const FEATURES = ['online_orders', 'online_payments', 'exports']
+const FEATURES = ['online_orders', 'online_payments', 'exports', 'loyalty']
 const CACHE_MS = 60 * 1000
 
 let cache = null, cachedAt = 0
@@ -24,11 +24,13 @@ const normalize = (row) => ({
     online_orders: !!Number(row.online_orders),
     online_payments: !!Number(row.online_payments),
     exports: !!Number(row.exports),
+    // Stamp card, rewards and customer emails (older databases without the column: off)
+    loyalty: !!Number(row.loyalty),
     sort: Number(row.sort) || 0,
 })
 
 // Used only if the plans table can't be read, so a DB hiccup never unlocks paid features
-const FALLBACK_FREE = normalize({ code: FREE, name: 'Free', price: 0, period_days: 30, max_products: 100, max_staff: 1, online_orders: 1, online_payments: 0, exports: 0 })
+const FALLBACK_FREE = normalize({ code: FREE, name: 'Free', price: 0, period_days: 30, max_products: 100, max_staff: 1, online_orders: 1, online_payments: 0, exports: 0, loyalty: 0 })
 
 const getPlans = async (force = false) => {
     if( !force && cache && Date.now() - cachedAt < CACHE_MS ) return cache
@@ -91,11 +93,11 @@ const staffLimitError = async (shop_id) => {
         : `The ${plan.name} plan allows ${plan.max_staff} staff ${plan.max_staff === 1 ? 'member' : 'members'} besides the owner. Upgrade the plan to add more.`
 }
 
-const FEATURE_NAMES = { online_orders: 'Online ordering', online_payments: 'Online payments', exports: 'Excel exports' }
+const FEATURE_NAMES = { online_orders: 'Online ordering', online_payments: 'Online payments', exports: 'Excel exports', loyalty: 'Customer rewards and emails' }
 
 const featureError = async (shop_id, feature) => {
     const plan = await planForShop(shop_id)
-    return plan[feature] ? null : `${FEATURE_NAMES[feature]} ${feature === 'exports' ? 'are' : 'is'} not part of the ${plan.name} plan. Upgrade the plan to use it.`
+    return plan[feature] ? null : `${FEATURE_NAMES[feature]} ${['exports', 'loyalty'].includes(feature) ? 'are' : 'is'} not part of the ${plan.name} plan. Upgrade the plan to use it.`
 }
 
 /** Route middleware: the current shop's plan must include `feature` (run after resolveShop) */
