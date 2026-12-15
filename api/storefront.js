@@ -21,6 +21,8 @@ const {parseHours, checkOrderTime} = require("../core/hours")
 const {parseZones} = require("../core/shopOnline")
 const {saveProof, removeProof} = require("../core/productImages")
 const {publicQrCodes} = require("../core/qrCodes")
+const {LOYALTY_COLUMNS, loyaltyFrom, upsertCustomer, phoneKey} = require("../core/customers")
+const {customerFromRequest} = require("../core/customerAuth")
 
 const MAX_LINES = 100
 const MAX_QUANTITY = 999
@@ -28,7 +30,7 @@ const TEN_MINUTES = 10 * 60 * 1000
 
 const PUBLIC_SHOP = `ID, name, slug, address, phone, messenger, viber, logo, accent, opening_hours, hours, prep_minutes, order_ahead,
     online_enabled, pickup_enabled, delivery_enabled, delivery_fee, delivery_zones, min_order, hide_out_of_stock,
-    payments_enabled, (paymongo_secret_enc IS NOT NULL) AS has_payment_key, qr_enabled, qr_codes, plan_code, plan_expires, status`
+    payments_enabled, (paymongo_secret_enc IS NOT NULL) AS has_payment_key, qr_enabled, qr_codes, plan_code, plan_expires, status, ${LOYALTY_COLUMNS}`
 
 /** How customers reach the shop, shown on the shop page and the order page */
 const contacts = (shop) => ({ phone: shop.phone || null, messenger: shop.messenger || null, viber: shop.viber || null })
@@ -54,6 +56,12 @@ const publicShop = (shop) => ({
     min_order: money(shop.min_order),
     online_payment: !!Number(shop.payments_enabled) && !!Number(shop.has_payment_key) && !!shop.plan && shop.plan.online_payments,
     qr_codes: publicQrCodes(shop),
+    // The stamp card, when the shop runs one (null otherwise)
+    loyalty: (() => {
+        const l = loyaltyFrom(shop, shop.plan)
+        return l.active ? { stamps_needed: l.stamps_needed, stamp_min_spend: l.stamp_min_spend, stamp_reward: l.stamp_reward,
+            birthday_reward: l.birthday_reward || null, welcome_reward: l.welcome_reward || null } : null
+    })(),
 })
 
 const findShop = async (slug) => {
@@ -267,6 +275,9 @@ module.exports = [
             const delivery_fee = fulfillment === 'delivery' ? (zone ? zone.fee : money(shop.delivery_fee)) : 0
             const total = money(subtotal + delivery_fee)
             const token = newToken()
+            // Signed in to their account at this shop: the order goes on it; otherwise matched by mobile number
+            const account = await customerFromRequest(req, shop.ID)
+            const optIn = body.marketing_opt_in === true
 
             let payment_proof = null
             if( proofData ) {
@@ -288,6 +299,21 @@ module.exports = [
                             zone ? zone.name : null, latitude, longitude, note || null, subtotal, delivery_fee, total, shop.ID]
                     )
                     const row = (await q(`SELECT ID, number FROM orders WHERE token = ?`, [token]))[0]
+                    const details = { name, phone, email, opt_in: optIn,
+                        ...(fulfillment === 'delivery' && { address, landmark, delivery_zone: zone ? zone.name : '' }) }
+                    let customer_id = null
+                    if( account ) {
+                        customer_id = account.ID
+                        // A new number that's already another customer's: keep the account's number
+                        const keep = !phoneKey(phone) || !!(await q(`SELECT ID FROM customers WHERE shop_id = ? AND phone_key = ? AND ID <> ?`, [shop.ID, phoneKey(phone), account.ID]))[0] ? 1 : 0
+                        await q(
+                            `UPDATE customers SET name = ?, phone = IF(? , phone, ?), phone_key = IF(?, phone_key, ?),
+                                address = COALESCE(?, address), landmark = COALESCE(?, landmark), delivery_zone = COALESCE(?, delivery_zone),
+                                marketing_opt_in = GREATEST(marketing_opt_in, ?), last_seen = CURRENT_TIMESTAMP() WHERE ID = ?`,
+                            [name, keep, phone, keep, phoneKey(phone), details.address || null, details.landmark || null, details.delivery_zone || null, optIn ? 1 : 0, account.ID]
+                        )
+                    } else customer_id = await upsertCustomer(q, shop.ID, details)
+                    if( customer_id ) await q(`UPDATE orders SET customer_id = ? WHERE ID = ?`, [customer_id, row.ID])
                     for( const item of items ) {
                         await q(
                             `INSERT INTO order_items (order_id, product_id, product_name, unit_id, unit_name, units_per, modifiers, note, price, cost, quantity) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
