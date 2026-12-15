@@ -9,6 +9,7 @@ const {resolveShop, requireShopRole} = require("../middleware/shop")
 const {query} = require("../core/db")
 const {audit} = require("../core/audit")
 const {unitsForShop} = require("../core/units")
+const {SALE_TOTAL} = require("../core/customers")
 
 const {requireFeature} = require("../core/plans")
 const MANAGE = [verifyAuth, resolveShop, requireShopRole('owner', 'manager'), requireFeature('exports')]
@@ -167,6 +168,34 @@ module.exports = [
                     ['Order #', 'Date', 'Status', 'Fulfillment', 'Payment', 'Paid', 'Customer', 'Phone', 'Email', 'Address', 'Subtotal', 'Delivery fee', 'Total', 'Cancel reason'],
                     ...rows.map(o => [o.number, o.date, o.status, o.fulfillment, o.payment_method, o.payment_status === 'paid' ? 'yes' : 'no',
                         o.customer_name, o.customer_phone, o.customer_email || '', o.address || '', money(o.subtotal), money(o.delivery_fee), money(o.total), o.cancel_reason || '']),
+                ]
+            }])
+        },
+        middlewares: MANAGE
+    },
+    {
+        /** The whole customer list with their figures */
+        method: "get",
+        path: "/export/customers",
+        callback: async (req, res) => {
+            const rows = await query(
+                `SELECT c.name, c.phone, c.email, c.address, c.tags, DATE_FORMAT(c.birthday, '%Y-%m-%d') AS birthday, c.marketing_opt_in, c.stamps,
+                        c.account_since IS NOT NULL AS has_account, c.note,
+                        DATE_FORMAT(c.first_seen, '%Y-%m-%d') AS first_seen, DATE_FORMAT(c.last_seen, '%Y-%m-%d') AS last_seen,
+                        COUNT(t.ID) AS orders, COALESCE(SUM(${SALE_TOTAL}), 0) AS spent
+                 FROM customers c LEFT JOIN transactions t ON t.shop_id = c.shop_id AND t.customer_id = c.ID
+                 WHERE c.shop_id = ? GROUP BY c.ID ORDER BY c.name ASC`,
+                [req.shop.ID]
+            )
+            if( !rows ) return res.status(500).json({ message: "Could not build the export" })
+            audit(req, 'export.customers', 'export', null, `Exported ${rows.length} customers`)
+            send(res, `${fileSlug(req)}-customers.xlsx`, [{
+                name: 'Customers',
+                cols: [{ wch: 24 }, { wch: 16 }, { wch: 26 }, { wch: 30 }, { wch: 16 }, { wch: 11 }, { wch: 8 }, { wch: 7 }, { wch: 8 }, { wch: 11 }, { wch: 11 }, { wch: 8 }, { wch: 11 }, { wch: 30 }],
+                data: [
+                    ['Name', 'Mobile', 'Email', 'Address', 'Tags', 'Birthday', 'Offers', 'Stamps', 'Account', 'First seen', 'Last seen', 'Orders', 'Spent', 'Note'],
+                    ...rows.map(c => [c.name, c.phone, c.email || '', c.address || '', c.tags || '', c.birthday || '', Number(c.marketing_opt_in) ? 'yes' : 'no',
+                        Number(c.stamps), Number(c.has_account) ? 'yes' : 'no', c.first_seen || '', c.last_seen || '', Number(c.orders), money(c.spent), c.note || '']),
                 ]
             }])
         },
