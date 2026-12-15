@@ -356,12 +356,12 @@ async function savePlan(req, res, code, creating) {
     const sort = Number.isInteger(Number(body.sort)) ? Number(body.sort) : (existing ? existing.sort : 10)
 
     const values = [name, description || null, Math.round(price * 100) / 100, period, products.value, staff.value,
-        flag('online_orders') ? 1 : 0, flag('online_payments') ? 1 : 0, flag('exports') ? 1 : 0, sort]
+        flag('online_orders') ? 1 : 0, flag('online_payments') ? 1 : 0, flag('exports') ? 1 : 0, flag('loyalty') ? 1 : 0, sort]
     const result = creating
-        ? await query(`INSERT INTO plans (name, description, price, period_days, max_products, max_staff, online_orders, online_payments, exports, sort, code)
-                       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, [...values, code])
+        ? await query(`INSERT INTO plans (name, description, price, period_days, max_products, max_staff, online_orders, online_payments, exports, loyalty, sort, code)
+                       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, [...values, code])
         : await query(`UPDATE plans SET name = ?, description = ?, price = ?, period_days = ?, max_products = ?, max_staff = ?,
-                       online_orders = ?, online_payments = ?, exports = ?, sort = ? WHERE code = ?`, [...values, code])
+                       online_orders = ?, online_payments = ?, exports = ?, loyalty = ?, sort = ? WHERE code = ?`, [...values, code])
     if( !result ) return res.status(500).json({message: "Could not save the plan"})
     clearPlanCache()
     adminLog(req, creating ? 'plan.created' : 'plan.updated', 'plan', code, `${creating ? 'Created' : 'Updated'} the ${name} plan`)
