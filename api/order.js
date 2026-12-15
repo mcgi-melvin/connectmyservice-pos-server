@@ -12,6 +12,7 @@ const {audit} = require("../core/audit")
 const {statusToCustomer, lowStockToShop} = require("../core/notifications")
 const {proofPath} = require("../core/productImages")
 const {formatWhen} = require("../core/hours")
+const {loyaltyForShop, earnStamp, touch} = require("../core/customers")
 
 const MEMBER = [verifyAuth, resolveShop]
 
@@ -158,6 +159,7 @@ module.exports = [
             if( minutes === undefined ) return res.status(400).json({ message: "Choose 5 to 240 minutes" })
 
             const reason = typeof req.body.reason === 'string' ? req.body.reason.trim().slice(0, 255) : ''
+            const loyalty = status === 'completed' && order.customer_id ? await loyaltyForShop(req.shop.ID) : null
             let lowStock = []
             const ok = await withRetry(async (q) => {
                 // The status guard in WHERE stops two staff members from moving the same order twice
@@ -176,8 +178,12 @@ module.exports = [
                     // Record the sale. Stock was reserved at checkout; older orders without a reservation take it now.
                     const sale = await createSale(q, {
                         shop_id: req.shop.ID, user_id: req.user.ID, amount_paid: order.subtotal, source: 'online',
-                        items: order.items, takeStockFor: Number(order.stock_reserved) ? null : 'online_order'
+                        items: order.items, takeStockFor: Number(order.stock_reserved) ? null : 'online_order', customer_id: order.customer_id || null
                     })
+                    if( order.customer_id ) {
+                        await touch(q, order.customer_id)
+                        await earnStamp(q, loyalty, { shop_id: req.shop.ID, customer_id: order.customer_id, amount: order.subtotal, transaction_id: sale.ID, user_id: req.user.ID })
+                    }
                     lowStock = sale.lowStock
                     await q(`UPDATE orders SET transaction_id = ? WHERE ID = ?`, [sale.ID, order.ID])
                 }
