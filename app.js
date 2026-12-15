@@ -93,10 +93,12 @@ setInterval(() => {
     sweepSubscriptionPayments().catch(e => console.error('Plan payment sweep failed:', e.message))
 }, 5 * 60 * 1000).unref()
 
+const {sweepCustomerAuth} = require('./core/customerAuth')
 // Expired sign-ins and reset links are useless; clear them out once an hour
 setInterval(() => {
     query(`DELETE FROM user_sessions WHERE expires < ?`, [Date.now()]).catch(() => {})
     query(`DELETE FROM password_resets WHERE expires < ?`, [Date.now() - 24 * 60 * 60 * 1000]).catch(() => {})
+    sweepCustomerAuth().catch(() => {})
 }, 60 * 60 * 1000).unref()
 
 const server = app.listen( process.env.APP_PORT, () => {
