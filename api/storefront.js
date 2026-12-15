@@ -28,7 +28,7 @@ const MAX_LINES = 100
 const MAX_QUANTITY = 999
 const TEN_MINUTES = 10 * 60 * 1000
 
-const PUBLIC_SHOP = `ID, name, slug, address, phone, messenger, viber, logo, accent, opening_hours, hours, prep_minutes, order_ahead,
+const PUBLIC_SHOP = `ID, name, slug, address, phone, messenger, viber, logo, accent, opening_hours, hours, prep_minutes, order_ahead, menu_grouped,
     online_enabled, pickup_enabled, delivery_enabled, delivery_fee, delivery_zones, min_order, hide_out_of_stock,
     payments_enabled, (paymongo_secret_enc IS NOT NULL) AS has_payment_key, qr_enabled, qr_codes, plan_code, plan_expires, status, ${LOYALTY_COLUMNS}`
 
@@ -47,6 +47,8 @@ const publicShop = (shop) => ({
     hours: parseHours(shop.hours),
     prep_minutes: Number(shop.prep_minutes) || 0,
     order_ahead: !!Number(shop.order_ahead),
+    // Products listed under category headings (the owner can switch to one list)
+    menu_grouped: shop.menu_grouped === undefined ? true : !!Number(shop.menu_grouped),
     logo: shop.logo || null,
     accent: shop.accent || null,
     pickup_enabled: !!Number(shop.pickup_enabled),
@@ -153,8 +155,13 @@ module.exports = [
 
             const hideOut = !!Number(shop.hide_out_of_stock)
             const modifiers = await modifiersForShop(shop.ID)
+            const categoryRows = await query(`SELECT ID, name FROM product_categories WHERE shop_id = ? ORDER BY sort ASC, name ASC`, [shop.ID]) || []
+            // The owner's order: categories first (uncategorised last), then each product's place in its category, then name
+            const categoryRank = new Map(categoryRows.map((c, i) => [String(c.ID), i]))
+            const rankOf = (p) => (p.category_id === null ? Infinity : categoryRank.get(String(p.category_id)) ?? Infinity)
             const products = (await new Product().getAll(shop.ID))
-                .filter(p => p.units.length)
+                .filter(p => p.units.length && !Number(p.online_hidden))
+                .sort((a, b) => rankOf(a) - rankOf(b) || (Number(a.sort) || 0) - (Number(b.sort) || 0) || a.name.localeCompare(b.name))
                 .map(p => {
                     const tracked = !!Number(p.track_stock)
                     const stock = Math.max(0, roundQty(p.stock))
@@ -172,12 +179,15 @@ module.exports = [
                         // null = not tracked (unlimited); otherwise base units available
                         stock: tracked ? stock : null,
                         low_stock: tracked && stock > 0 && stock <= Number(p.low_stock_threshold),
+                        featured_rank: p.featured_rank === null || p.featured_rank === undefined ? null : Number(p.featured_rank),
                     }
                 })
                 .filter(p => !(hideOut && p.stock === 0))
             const usedCategories = new Set(products.map(p => String(p.category_id)))
-            const categories = (await query(`SELECT ID, name FROM product_categories WHERE shop_id = ? ORDER BY name ASC`, [shop.ID]) || [])
-                .filter(c => usedCategories.has(String(c.ID)))
+            const categories = categoryRows.filter(c => usedCategories.has(String(c.ID)))
+            // The owner's Featured row, in their order
+            const featured = products.filter(p => p.featured_rank !== null).sort((a, b) => a.featured_rank - b.featured_rank).map(p => p.ID)
+            products.forEach(p => delete p.featured_rank)
 
             // Popular: the shop's best sellers over the last 30 days, by the number of sales they were on
             const shown = new Set(products.map(p => p.ID))
@@ -189,7 +199,7 @@ module.exports = [
                 [shop.ID]
             )) || []).map(row => row.product_id).filter(id => shown.has(id)).slice(0, 8)
 
-            res.json({ categories, products, popular })
+            res.json({ categories, products, popular, featured })
         }
     },
     {
@@ -251,7 +261,10 @@ module.exports = [
 
             // Price every line from the database, never from the client
             const items = []
+            // Register-only products can't be ordered online
+            const hidden = new Set(((await query(`SELECT ID FROM products WHERE shop_id = ? AND online_hidden = 1`, [shop.ID])) || []).map(r => r.ID))
             for( const line of lines ) {
+                if( line && hidden.has(line.product_id) ) return res.status(400).json({ message: "An item in your cart is no longer available" })
                 const { item, error, product, message } = await resolveLine(shop.ID, line, MAX_QUANTITY)
                 if( error === 'modifiers' ) return res.status(400).json({ message })
                 if( error === 'product' || error === 'archived' ) return res.status(400).json({ message: "An item in your cart is no longer available" })
