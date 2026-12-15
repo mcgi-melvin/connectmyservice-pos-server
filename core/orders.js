@@ -18,7 +18,7 @@ const money = (value) => Math.round(Number(value || 0) * 100) / 100
 const ORDER_COLUMNS = `ID, number, token, status, fulfillment, scheduled_for, ready_at, payment_method, payment_status, payment_channel, payment_ref, payment_proof,
     paymongo_session_id, paymongo_checkout_url, paid_at, stock_reserved, customer_name, customer_phone, customer_email,
     address, landmark, delivery_zone, latitude, longitude, note,
-    subtotal, delivery_fee, total, cancel_reason, cancelled_by, transaction_id, date_created, date_updated`
+    subtotal, delivery_fee, total, cancel_reason, cancelled_by, transaction_id, customer_id, date_created, date_updated`
 
 const normalise = (order) => order && ({
     ...order,
