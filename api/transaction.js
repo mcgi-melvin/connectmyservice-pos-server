@@ -8,6 +8,7 @@ const {verifyAuth} = require("../middleware/user")
 const {resolveShop} = require("../middleware/shop")
 const {registerProfile} = require("../core/shopTypes")
 const {validateDiscount, saleTotals} = require("../core/discounts")
+const {loyaltyForShop, earnStamp, touch, availableRewards} = require("../core/customers")
 
 const MAX_ITEMS = 500
 
@@ -85,11 +86,28 @@ module.exports = [
             if( amount_paid + 1e-9 < total )
                 return res.status(400).json({ message: "Amount paid is less than the total" })
 
-            // One database transaction: receipt number, items and stock all save together or not at all
+            // Optional: the customer this sale is for (their history and stamp card)
+            let customer = null
+            if( req.body.customer_id !== undefined && req.body.customer_id !== null && req.body.customer_id !== '' ) {
+                if( !/^\d{1,20}$/.test(String(req.body.customer_id)) ) return res.status(400).json({ message: "Customer not found" })
+                customer = (await query(`SELECT ID FROM customers WHERE ID = ? AND shop_id = ?`, [req.body.customer_id, req.shop.ID]) || [])[0]
+                if( !customer ) return res.status(400).json({ message: "That customer is no longer on your list. Pick them again." })
+            }
+            const loyalty = customer ? await loyaltyForShop(req.shop.ID) : null
+
+            // One database transaction: receipt number, items, stock and the customer's stamp all save together or not at all
             let sale
             try {
-                sale = await withRetry(q => createSale(q, { shop_id: req.shop.ID, user_id: req.user.ID, amount_paid, source: 'pos', items, order_type, table_no, service_charge,
-                discount_holders: discount.holders.length ? discount.holders : null, party_size: discount.party_size, vat_exempt, discount: discount_amount }))
+                sale = await withRetry(async (q) => {
+                    const sale = await createSale(q, { shop_id: req.shop.ID, user_id: req.user.ID, amount_paid, source: 'pos', items, order_type, table_no, service_charge,
+                        discount_holders: discount.holders.length ? discount.holders : null, party_size: discount.party_size, vat_exempt, discount: discount_amount,
+                        customer_id: customer ? customer.ID : null })
+                    if( customer ) {
+                        await touch(q, customer.ID)
+                        sale.stamped = await earnStamp(q, loyalty, { shop_id: req.shop.ID, customer_id: customer.ID, amount: total, transaction_id: sale.ID, user_id: req.user.ID })
+                    }
+                    return sale
+                })
             } catch (e) {
                 console.error(e)
                 return res.status(500).json({ message: "Transaction failed. Nothing was saved, please try again." })
@@ -97,7 +115,14 @@ module.exports = [
             lowStockToShop(req.shop.ID, sale.lowStock)
 
             const transaction = await new Transaction().get({ ID: sale.ID, shop_id: req.shop.ID })
-            res.json({ message: "Transaction successful", transaction, low_stock: sale.lowStock.map(p => ({ name: p.name, stock: p.stock_after })) })
+            // The customer's stamp card after this sale, for the "sale complete" screen
+            let customerResult = null
+            if( customer ) {
+                const c = (await query(`SELECT * FROM customers WHERE ID = ?`, [customer.ID]) || [])[0]
+                if( c ) customerResult = { ID: String(c.ID), name: c.name, stamps: Number(c.stamps), stamped: sale.stamped || 0,
+                    stamps_needed: loyalty.active ? loyalty.stamps_needed : null, stamp_reward: loyalty.stamp_reward || null, rewards: await availableRewards(c, loyalty) }
+            }
+            res.json({ message: "Transaction successful", transaction, customer: customerResult, low_stock: sale.lowStock.map(p => ({ name: p.name, stock: p.stock_after })) })
         },
         middlewares: [verifyAuth, resolveShop]
     },
