@@ -59,6 +59,7 @@ CREATE TABLE IF NOT EXISTS shops (
     hours JSON, -- weekly hours, see core/hours.js; NULL = always open
     prep_minutes SMALLINT NOT NULL DEFAULT 20,
     order_ahead TINYINT(1) NOT NULL DEFAULT 1,
+    menu_grouped TINYINT(1) NOT NULL DEFAULT 1, -- online shop lists products under category headings
     hide_out_of_stock TINYINT(1) NOT NULL DEFAULT 1,
     payments_enabled TINYINT(1) NOT NULL DEFAULT 0,
     paymongo_secret_enc TEXT,
@@ -109,6 +110,9 @@ CREATE TABLE IF NOT EXISTS products (
     calories INT UNSIGNED NULL, -- optional: kcal per serving
     image VARCHAR(100) NULL, -- photo file name in uploads/products
     category_id BIGINT NULL,
+    sort INT NOT NULL DEFAULT 0, -- order inside its category on the online shop (ties by name)
+    featured_rank SMALLINT NULL, -- NULL = not featured; else its place in the online shop's Featured row
+    online_hidden TINYINT(1) NOT NULL DEFAULT 0, -- 1 = register only, not on the online shop
     base_unit VARCHAR(10) NOT NULL DEFAULT 'pc',
     allow_decimal TINYINT(1) NOT NULL DEFAULT 0,
     cost DECIMAL(10,2) NULL,
@@ -140,6 +144,7 @@ CREATE TABLE IF NOT EXISTS product_categories (
     shop_id VARCHAR(45) NOT NULL,
     name VARCHAR(45) NOT NULL,
     description VARCHAR(500),
+    sort INT NOT NULL DEFAULT 0, -- order on the online shop (ties by name)
     date_created TIMESTAMP DEFAULT CURRENT_TIMESTAMP(),
     FOREIGN KEY (shop_id) REFERENCES shops (ID)
 );
