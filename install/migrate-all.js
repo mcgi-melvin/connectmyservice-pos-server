@@ -8,7 +8,7 @@
 const path = require('path')
 const {execFileSync} = require('child_process')
 
-const steps = ['migrate-shops.js', ...Array.from({ length: 19 }, (_, i) => `migrate-phase${i + 2}.js`)]
+const steps = ['migrate-shops.js', ...Array.from({ length: 20 }, (_, i) => `migrate-phase${i + 2}.js`)]
 
 for( const file of steps ) {
     console.log(`\n== ${file}`)
