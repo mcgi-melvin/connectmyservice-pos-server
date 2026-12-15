@@ -1,0 +1,5090 @@
+[
+ {
+  "id": "4013f16a8264aa40e10ac27c723b97ab66a1fed7",
+  "barcode": "4802288813121",
+  "name": "Happy Baby Pants Large 12pants",
+  "category": "Baby Items"
+ },
+ {
+  "id": "95d5ec523bf28c2b80b88ef4772809802835792a",
+  "barcode": "4802288813046",
+  "name": "Happy Baby Pants Large 4pants",
+  "category": "Baby Items"
+ },
+ {
+  "id": "da03760766862286455938d9130d0f954a4ccfc4",
+  "barcode": "4802288812124",
+  "name": "Happy Baby pants Medium 12 pants",
+  "category": "Baby Items"
+ },
+ {
+  "id": "3b575058e55428ac421e346bc122582749c33554",
+  "barcode": "4802288812049",
+  "name": "Happy Baby Pants Medium 4pants",
+  "category": "Baby Items"
+ },
+ {
+  "id": "a46578c56a8c15c98a214434fead65431fc4b86d",
+  "barcode": "4802288814128",
+  "name": "Happy Baby Pants XL 12pants",
+  "category": "Baby Items"
+ },
+ {
+  "id": "c8a874ebd70ccc24b074f21f9013b9b3b48bfc63",
+  "barcode": "4802288815125",
+  "name": "Happy Baby Pants XXL 12pants",
+  "category": "Baby Items"
+ },
+ {
+  "id": "696d5e44dbf14370dff909315a6c78efbc1bfa4f",
+  "barcode": "4802288815040",
+  "name": "Happy Baby Pants XXL 4pants",
+  "category": "Baby Items"
+ },
+ {
+  "id": "9c4569224047c34366f46f45bf7132bb810c567d",
+  "barcode": "8850007011132",
+  "name": "Johnson's Baby Powder 100g",
+  "category": "Baby Items"
+ },
+ {
+  "id": "7c1498958366212ad564e1026bc1e37bcfb74db2",
+  "barcode": "48032742",
+  "name": "Johnson's Baby Powder 25g",
+  "category": "Baby Items"
+ },
+ {
+  "id": "406fbb3308e6cade61da8e1d373327430d69789a",
+  "barcode": "48040693",
+  "name": "Johnson's Blossoms baby Powder 25g",
+  "category": "Baby Items"
+ },
+ {
+  "id": "91f8db2eb218dc75629b09a3f19c766ad15adb20",
+  "barcode": "48035996",
+  "name": "Johnsons Baby Oil 25ml",
+  "category": "Baby Items"
+ },
+ {
+  "id": "90305ec05cc2b279bb908c9181974a207e39827a",
+  "barcode": "4801010501213",
+  "name": "Johnsons Baby Oil 50ml",
+  "category": "Baby Items"
+ },
+ {
+  "id": "52d98d52200619381cfa9a7efb2f1dea28261d8b",
+  "barcode": "48033459",
+  "name": "Johnsons Baby Powder 50g",
+  "category": "Baby Items"
+ },
+ {
+  "id": "241c4d50e0d41ba3a906a9cda2577ae8cb71428c",
+  "barcode": "4801010120117",
+  "name": "Johnsons Bedtime Baby Powder 25g ",
+  "category": "Baby Items"
+ },
+ {
+  "id": "942e4ed6947ead92df3e5dec47283a200ea8f11f",
+  "barcode": "6134356",
+  "name": "Johnsons Blossoms Baby Powder 50g",
+  "category": "Baby Items"
+ },
+ {
+  "id": "97afad995288bc1507813483ec0eb3da33294ec4",
+  "barcode": "6134347",
+  "name": "Johnsons Complete Care Baby Powder 50g",
+  "category": "Baby Items"
+ },
+ {
+  "id": "bf86059cf58133519edb55e729a89cc4b6c53e49",
+  "barcode": "48032766",
+  "name": "Johnsons Regular Baby Cologne 25ml",
+  "category": "Baby Items"
+ },
+ {
+  "id": "2cff4670ef508b5c2602c7b4b40dd23e6ff431a2",
+  "barcode": "4801010122227",
+  "name": "Johnsons Summer Swing Baby Cologne 50ml",
+  "category": "Baby Items"
+ },
+ {
+  "id": "9c71acd91a7f6722b1cefbf222df73190bf1eb4d",
+  "barcode": "4806525540283",
+  "name": "Tender Love Baby Wipes 20 Scented ",
+  "category": "Baby Items"
+ },
+ {
+  "id": "c800fdd04becb9a90c79cc5b8cb1e0a0d50ef669",
+  "barcode": "8850006946312",
+  "name": "TenderCare Classic Mild 25g",
+  "category": "Baby Items"
+ },
+ {
+  "id": "12d189f4ae05fcb05c6ace121d8ad3f77c55adbe",
+  "barcode": "8850006590355",
+  "name": "TenderCare Classic Mild 50g",
+  "category": "Baby Items"
+ },
+ {
+  "id": "491960f316e47bca361481e559e81a1a3aa2c764",
+  "barcode": "8850006940976",
+  "name": "TenderCare Lavender&Oat Milk 50g",
+  "category": "Baby Items"
+ },
+ {
+  "id": "a755b9861cc826efb97d20a7dbfa8ccdaeee4ee7",
+  "barcode": "4808647210099",
+  "name": "Calumet Baking Powder 50g",
+  "category": "Baking"
+ },
+ {
+  "id": "d82b5eac1cfa3afdaa98ead59878142e0664629c",
+  "barcode": "731126012003",
+  "name": "Cream All Purpose Flour ",
+  "category": "Baking"
+ },
+ {
+  "id": "b83a3eea67ec7333fb742bb78a19a33b9e533fa8",
+  "barcode": "731126011105",
+  "name": "Cream Pure Cornstarch 1kg",
+  "category": "Baking"
+ },
+ {
+  "id": "e392a8d98018447fa4580801ba43ca1c789b4fa4",
+  "barcode": "731126011020",
+  "name": "Cream Pure Cornstarch 200g",
+  "category": "Baking"
+ },
+ {
+  "id": "36f41cb565a846c6f995cb63da3c7cebbf038cc2",
+  "barcode": "731126011044",
+  "name": "Cream Pure Cornstarch 400g",
+  "category": "Baking"
+ },
+ {
+  "id": "1a3dc8ef064f26a8977c374a6548732a797efa2a",
+  "barcode": "4806014001196",
+  "name": "GoodLife Japanese style Bread Crumbs 230g",
+  "category": "Baking"
+ },
+ {
+  "id": "640daf597b13f790b3b8f6fdd7cdf364509719c4",
+  "barcode": "4806014092835",
+  "name": "GoodLife Japanese style Bread Crumbs 80g",
+  "category": "Baking"
+ },
+ {
+  "id": "2c6ff1442165d805c48f1c73e5a03c09a3812046",
+  "barcode": "4806524342932",
+  "name": "Injoy Cheese Powder 200g",
+  "category": "Baking"
+ },
+ {
+  "id": "ab40f6c9f6e7258ee90b879fd08fb9872ea93fa1",
+  "barcode": "4806525660691",
+  "name": "Mr. Gulaman Flavored Coffee 10packsx25g Box",
+  "category": "Baking"
+ },
+ {
+  "id": "a848e9cbbd4454aaded8bf6aa1d8cb5579da9953",
+  "barcode": "4806525660684",
+  "name": "Mr. Gulaman Flavored Coffee sachet",
+  "category": "Baking"
+ },
+ {
+  "id": "7ac5bc2e356860e4fe909898a9d9efadd32c1d74",
+  "barcode": "4809013526240",
+  "name": "Mr. Gulaman Flavored Grape 10packsx25g Box",
+  "category": "Baking"
+ },
+ {
+  "id": "bfd87c6069fc079b6cccf59b54ac3879b5d932a0",
+  "barcode": "4809013526295",
+  "name": "Mr. Gulaman Flavored Grape sachet",
+  "category": "Baking"
+ },
+ {
+  "id": "9c0787e7c12f2bd20564f7e25f5539b9b5156327",
+  "barcode": "4809013526233",
+  "name": "Mr. Gulaman Flavored Lychee 10packsx25g Box",
+  "category": "Baking"
+ },
+ {
+  "id": "8a278e95001d7959d56d6f4f2d4911b30dab8fa1",
+  "barcode": "4809013526288",
+  "name": "Mr. Gulaman Flavored Lychee sachet",
+  "category": "Baking"
+ },
+ {
+  "id": "c839ccbc7fc5671908f5ae9432de87b6550d3d2b",
+  "barcode": "4809013526257",
+  "name": "Mr. Gulaman Flavored Orange 10packsx25g Box",
+  "category": "Baking"
+ },
+ {
+  "id": "69e20bd6d90302abd482de2b02c6afa0a1a656c0",
+  "barcode": "4809013526301",
+  "name": "Mr. Gulaman Flavored Orange sachet",
+  "category": "Baking"
+ },
+ {
+  "id": "b4802555671d355f2598a03b4e57c17a034040a7",
+  "barcode": "4809013526455",
+  "name": "Mr. Gulaman Unflavored Black 10packsx25g Box",
+  "category": "Baking"
+ },
+ {
+  "id": "40299ce683b28932f893d3eb19adf75941430f8a",
+  "barcode": "4809013526448",
+  "name": "Mr. Gulaman Unflavored Black sachet",
+  "category": "Baking"
+ },
+ {
+  "id": "fdb9a6b29307df80a87fb4c11a0d5520169fab6e",
+  "barcode": "4809013526370",
+  "name": "Mr. Gulaman Unflavored Green 10packsx25g Box",
+  "category": "Baking"
+ },
+ {
+  "id": "e24d40db4ff01e119ecc219e82a764214403602c",
+  "barcode": "4809013526325",
+  "name": "Mr. Gulaman Unflavored Green sachet",
+  "category": "Baking"
+ },
+ {
+  "id": "f1b29cdcb636bcb7a4b126a8f1646fbe21dd30e1",
+  "barcode": "4809013526363",
+  "name": "Mr. Gulaman Unflavored Red 10packsx25g Box",
+  "category": "Baking"
+ },
+ {
+  "id": "2de2dbb72ba7189baee32bb601b33ad256c2667e",
+  "barcode": "4809013526318",
+  "name": "Mr. Gulaman Unflavored Red sachet",
+  "category": "Baking"
+ },
+ {
+  "id": "ed1baaf0ebd4fd4c8a02e4057107a59900a1efcb",
+  "barcode": "4809013526400",
+  "name": "Mr. Gulaman unflavored White 10packsx25g Box",
+  "category": "Baking"
+ },
+ {
+  "id": "436c338c36762f7879a2ac5c74da6fdf6efeafcc",
+  "barcode": "4809013526356",
+  "name": "Mr. Gulaman Unflavored White sachet",
+  "category": "Baking"
+ },
+ {
+  "id": "d991192b5a09a97d0750cef9e6e7a1baff153d43",
+  "barcode": "4809013526394",
+  "name": "Mr. Gulaman unflavored Yellow 10packsx25g Box",
+  "category": "Baking"
+ },
+ {
+  "id": "cab1855c4c9ee0f5b655dc82238ce5f605449793",
+  "barcode": "4809013526349",
+  "name": "Mr. Gulaman Unflavored Yellow sachet",
+  "category": "Baking"
+ },
+ {
+  "id": "111301c831458c6d5a952f92a83947cdf0c71c2e",
+  "barcode": "4800300200089",
+  "name": "Queen All Purpose Flour 200g",
+  "category": "Baking"
+ },
+ {
+  "id": "7325b12c2e70f6629654ea6226b8ce7c7867a330",
+  "barcode": "4800300022124",
+  "name": "Queen Double Acting Baking Powder 200g",
+  "category": "Baking"
+ },
+ {
+  "id": "8f2d05eefeacb0896ade7e7e0fb5f5879a2caac5",
+  "barcode": "4800017981400",
+  "name": "RAM Baking Soda 125g",
+  "category": "Baking"
+ },
+ {
+  "id": "99a7cd0853546513e7738dae66d2e37fc26bf8df",
+  "barcode": "4800017974808",
+  "name": "RAM Baking Soda 250g",
+  "category": "Baking"
+ },
+ {
+  "id": "4190ce68cf28ef0ce6247c9504732c0351292776",
+  "barcode": "4800017961808",
+  "name": "RAM California Seedless Raisins 50g",
+  "category": "Baking"
+ },
+ {
+  "id": "8c2f14e6bad184ee2f4be53967a838d0159845c6",
+  "barcode": "4800017917003",
+  "name": "RAM Raisins 30g box",
+  "category": "Baking"
+ },
+ {
+  "id": "174957042c855138bf4c1d36ea77ce480de47c56",
+  "barcode": "014285000914",
+  "name": "UFC Golden Fiesta Palm oil cholesterol-free",
+  "category": "Baking"
+ },
+ {
+  "id": "0ee889127cbb3766508e3a8e76d9b4a9319e5aa3",
+  "barcode": "4801668607145",
+  "name": "UFC Hapi Fiesta Vegetable Oil 200ml",
+  "category": "Baking"
+ },
+ {
+  "id": "cd375b0dadb2c5366764be7bfafd2d49450fe116",
+  "barcode": "4801668604885",
+  "name": "UFC Hapi Fiesta Vegetable Oil 900ml",
+  "category": "Baking"
+ },
+ {
+  "id": "acd1e71821de914da0c5680b9e960eb020385cb2",
+  "barcode": "4806501597607",
+  "name": "Anlene Plain 30g",
+  "category": "Beverages"
+ },
+ {
+  "id": "ac3b6d045a0db2f29b9d254e11cb04188daf7e18",
+  "barcode": "4806527715160",
+  "name": "Arcy's Root Beer Mismo",
+  "category": "Beverages"
+ },
+ {
+  "id": "2efc714f643bea3924e1786f0dbc42cf0ccca367",
+  "barcode": "4800361410816",
+  "name": "Bear Brand Fortified Swak Pack 33g",
+  "category": "Beverages"
+ },
+ {
+  "id": "3c682b97814b565577b55aa5e3daa5e27d51566d",
+  "barcode": "748485401744",
+  "name": "Birch Tree Adult Boost 33g",
+  "category": "Beverages"
+ },
+ {
+  "id": "d323741cd5405f9633a6d1dc8f502451bc81d165",
+  "barcode": "748485401621",
+  "name": "Birch Tree Choco Milk Drink 29g",
+  "category": "Beverages"
+ },
+ {
+  "id": "a5ab9b8eb3b7deb2c06184e754edb9547ea84111",
+  "barcode": "748485401591",
+  "name": "Birch Tree Fortified 150g",
+  "category": "Beverages"
+ },
+ {
+  "id": "f2903cba96589c4307bca07486b687bfb0eaf1fd",
+  "barcode": "748485401492",
+  "name": "Birch Tree Fortified 33g",
+  "category": "Beverages"
+ },
+ {
+  "id": "5d79725304ae938afb04c0e12027e22229c7d6db",
+  "barcode": "4801981116072",
+  "name": "Coke 1.5L",
+  "category": "Beverages"
+ },
+ {
+  "id": "6e9ef17113266531c94cc9489e639b8c40389ba3",
+  "barcode": "4801981118502",
+  "name": "Coke Mismo",
+  "category": "Beverages"
+ },
+ {
+  "id": "5b7bde363d4c6c7c0c80c6a4625697ce973015e7",
+  "barcode": "4800024562739",
+  "name": "Del Monte Pineapple Juice 1.36L",
+  "category": "Beverages"
+ },
+ {
+  "id": "804788ce47fcafe68cb395b08f335ff7ae5804e2",
+  "barcode": "4800024562692",
+  "name": "Del Monte Pineapple Juice 240ml",
+  "category": "Beverages"
+ },
+ {
+  "id": "8caba73a86d5455816e1154f92a1d599803c825c",
+  "barcode": "8996001603444",
+  "name": "Energen Champion Twin Pack 70g",
+  "category": "Beverages"
+ },
+ {
+  "id": "bd6ab44abe996d8bedcc3bc72b5613814aee92e1",
+  "barcode": "8996001440049",
+  "name": "Energen Choco",
+  "category": "Beverages"
+ },
+ {
+  "id": "157d44c84aabc22e60d49a0ff6b84b6eeaac3694",
+  "barcode": "8996001603284",
+  "name": "Energen Pandesal Mate 30g",
+  "category": "Beverages"
+ },
+ {
+  "id": "94936e8d3af0e4105ae8b8ced35cfc2eac28d857",
+  "barcode": "8996001440124",
+  "name": "Energen Vanilla",
+  "category": "Beverages"
+ },
+ {
+  "id": "0e6f7b1a162f8f20ab512dea2dfc68e8089c4ede",
+  "barcode": "4806518687179",
+  "name": "Gin",
+  "category": "Beverages"
+ },
+ {
+  "id": "8b578e92f1501132c15e2d0ea798609fb47e97bf",
+  "barcode": "4800130100016",
+  "name": "Gin 4x4",
+  "category": "Beverages"
+ },
+ {
+  "id": "ce43018300ce746f5dfdb5ea1cc2d6abd115a76c",
+  "barcode": "4800130100023",
+  "name": "Gin Bilog",
+  "category": "Beverages"
+ },
+ {
+  "id": "509be8d452d163f7044c3705b3925f30cf68c1fd",
+  "barcode": "4800016022258",
+  "name": "Great Taste Choco Coffee Mix 50g",
+  "category": "Beverages"
+ },
+ {
+  "id": "21da9e3429e1f1c95f2bb487fd680e5fa6d05c58",
+  "barcode": "4800016022906",
+  "name": "Great Taste Granules Strong Stick",
+  "category": "Beverages"
+ },
+ {
+  "id": "4c2ea95137cb2ae9d5cd1f405b811a8290a5ef3b",
+  "barcode": "4800016021169",
+  "name": "Great Taste Original Coffee Mix Twin Pack 33g",
+  "category": "Beverages"
+ },
+ {
+  "id": "a62b77ecd8a8b36db53d65d3b07ce6f28d2eeba0",
+  "barcode": "4800016022180",
+  "name": "Great Taste White Crema Twin Pack 50g",
+  "category": "Beverages"
+ },
+ {
+  "id": "00b3548715743a777b487aa976f54e46e2aa5f28",
+  "barcode": "4800016022265",
+  "name": "Great Taste White Twin Pack 50g",
+  "category": "Beverages"
+ },
+ {
+  "id": "ae7b710d9667709ad21f7d25d6998b004b35acc1",
+  "barcode": "4806516760089",
+  "name": "Jersey Don Sebio Tablia Classic 4 in 1",
+  "category": "Beverages"
+ },
+ {
+  "id": "fffb641c5785d51945505ca379a396134f07f9dc",
+  "barcode": "8996001410226",
+  "name": "Kopiko Black 3 in one 30g",
+  "category": "Beverages"
+ },
+ {
+  "id": "a6cfcfa506c7afb6ff63f1834123632d3a288a2c",
+  "barcode": "8998666001702",
+  "name": "Kopiko Black 3 in one Promo Twin 60g",
+  "category": "Beverages"
+ },
+ {
+  "id": "5112d61d2b42292fce01b1ab58294db2bec43ee2",
+  "barcode": "8998666001726",
+  "name": "Kopiko Blanca Creamy Coffee Twin Pack 58g",
+  "category": "Beverages"
+ },
+ {
+  "id": "ac43c2354f3cac6f090aadf538fc9802333718fc",
+  "barcode": "8996001414309",
+  "name": "Kopiko Blanca Single pack",
+  "category": "Beverages"
+ },
+ {
+  "id": "c2d4803445f89ba64176e473ab728028b01c3542",
+  "barcode": "8996001410547",
+  "name": "Kopiko Brown Coffee 27.5g",
+  "category": "Beverages"
+ },
+ {
+  "id": "d839b59bf783dcb65a3814fc40df2c59f84ef3a2",
+  "barcode": "8998666001719",
+  "name": "Kopiko Brown Coffee Twin Pack 35g",
+  "category": "Beverages"
+ },
+ {
+  "id": "cdfaf9708a5bd7471ff67b12d0e7cdad33f44dd3",
+  "barcode": "8998666002983",
+  "name": "Kopiko Cafe Mocha Twin Pack",
+  "category": "Beverages"
+ },
+ {
+  "id": "bbc49d0aa1008d0a38087e24c423435a0fa03b59",
+  "barcode": "8996001414002",
+  "name": "Kopiko Cappuccino",
+  "category": "Beverages"
+ },
+ {
+  "id": "d4cc08b5cc28c6083d6812eee18cb1567ae32190",
+  "barcode": "8996001410981",
+  "name": "Kopiko L.A Coffee",
+  "category": "Beverages"
+ },
+ {
+  "id": "b1612b95746ce645bf94c6084e2e1ca39ce3f945",
+  "barcode": "8996001600399",
+  "name": "Le Minerale Bottle 1500ml",
+  "category": "Beverages"
+ },
+ {
+  "id": "5f8a57e06204875b8d65717e0c4abaac5346b19a",
+  "barcode": "8996001600269",
+  "name": "Le Minerale Bottle 600ml",
+  "category": "Beverages"
+ },
+ {
+  "id": "1a4a6526589c19db3b833892f9ce5aba3094d8d2",
+  "barcode": "4800361413480",
+  "name": "Milo Champion Formula 24g",
+  "category": "Beverages"
+ },
+ {
+  "id": "d576cc71227d27019aaabd9ac2a7ef79095c3211",
+  "barcode": "4800361415293",
+  "name": "Milo Promo Twin 48g",
+  "category": "Beverages"
+ },
+ {
+  "id": "9291dcff1dcc8b066d3071df6060c1508d1e7716",
+  "barcode": "4803925151262",
+  "name": "Mug Root Beer",
+  "category": "Beverages"
+ },
+ {
+  "id": "072528ca50377d37e5f8c2b209934df0e822b088",
+  "barcode": "4800361339568",
+  "name": "Nescafe Classic Stick",
+  "category": "Beverages"
+ },
+ {
+  "id": "f77a96a113955204cece0cbc6fce87725993baf3",
+  "barcode": "4800361393096",
+  "name": "Nescafe Creamy White Single pack",
+  "category": "Beverages"
+ },
+ {
+  "id": "0f4f2200bb801e9c3faf7ef9ac9b44a753537d05",
+  "barcode": "4800361416726",
+  "name": "Nescafe Creamy White Twin Pack 58g",
+  "category": "Beverages"
+ },
+ {
+  "id": "e824c5d522f761cc593a287eec75e6c24fd93579",
+  "barcode": "4800361415347",
+  "name": "Nescafe Original Twin Pack 56g",
+  "category": "Beverages"
+ },
+ {
+  "id": "fd7ac79651d34bd473e19a665463044a8680262f",
+  "barcode": "4800361382083",
+  "name": "Nestea Apple Black Tea 25g",
+  "category": "Beverages"
+ },
+ {
+  "id": "7c6b97732c31b53bc1b6a77e5f82649e09a5e98e",
+  "barcode": "4800361387989",
+  "name": "Nestea Honey Blend Black Tea 25",
+  "category": "Beverages"
+ },
+ {
+  "id": "66d2f4b32febfef0d50bd68582a8855dccc8f81e",
+  "barcode": "4800361379557",
+  "name": "Nestea Lemon Black Tea 25g",
+  "category": "Beverages"
+ },
+ {
+  "id": "4f66eaaa98196cea4ff4ed0666b95e6191443944",
+  "barcode": "4801032211138",
+  "name": "Red Horse 1L",
+  "category": "Beverages"
+ },
+ {
+  "id": "d5fed4d2b235a520ba013ca58ff83f370015dcc4",
+  "barcode": "4801981116171",
+  "name": "Royal 1.5L",
+  "category": "Beverages"
+ },
+ {
+  "id": "1faa20b3a1e4a2b6921ad2f04da36e3da1aa3edc",
+  "barcode": "4801981118519",
+  "name": "Royal True Orange Mismo",
+  "category": "Beverages"
+ },
+ {
+  "id": "71dd20f8817471b98f1c3cdd2de3e28be64f251e",
+  "barcode": "4806513742194",
+  "name": "San Mig Barako 3in1 Coffee MIx",
+  "category": "Beverages"
+ },
+ {
+  "id": "380ba001026b451b9be2b54d6451c18742afe3df",
+  "barcode": "4806513740008",
+  "name": "San Mig Original 3in1 Coffee Mix",
+  "category": "Beverages"
+ },
+ {
+  "id": "f94bd10be8684a862fe623cd134c8223a09f6d84",
+  "barcode": "4806513741814",
+  "name": "San Mig Super Coffee Crema White Coffee 3in1",
+  "category": "Beverages"
+ },
+ {
+  "id": "785ca3955c97f9f2514d776aa998e1261ebfb780",
+  "barcode": "4801981116270",
+  "name": "Sprite 1.5L",
+  "category": "Beverages"
+ },
+ {
+  "id": "2b93c3a0dbb82629c1597a2a0ca7bb81d3f4e4bb",
+  "barcode": "4801981118601",
+  "name": "Sprite Mismo",
+  "category": "Beverages"
+ },
+ {
+  "id": "601e5a28462ea8b03af475a3b0d634c6a33062f8",
+  "barcode": "4800016091278",
+  "name": "Swiss miss choco milk blends creamy choco mallows flavor 20g",
+  "category": "Beverages"
+ },
+ {
+  "id": "e8f0fe42e82798b9f9dd2cf393a98f2db96b3e8f",
+  "barcode": "7622300858599",
+  "name": "Tang Calamansi 20g",
+  "category": "Beverages"
+ },
+ {
+  "id": "17d2b88a3a46fb947d47ba207aec9e65f852f540",
+  "barcode": "7622300858575",
+  "name": "Tang Dalandan 20g",
+  "category": "Beverages"
+ },
+ {
+  "id": "466b9f925e57db6858cb3c5c3d93fd5f57ac2066",
+  "barcode": "7622300808365",
+  "name": "Tang Four Season 20g",
+  "category": "Beverages"
+ },
+ {
+  "id": "d09167bcb4ac140822a8ff2cf5d18b5f7c7a8f56",
+  "barcode": "7622300637996",
+  "name": "Tang Grape 20g",
+  "category": "Beverages"
+ },
+ {
+  "id": "231a5a70dca9a683beacf7543e57b37af395c8c1",
+  "barcode": "7622210706744",
+  "name": "Tang Guyabano 20g",
+  "category": "Beverages"
+ },
+ {
+  "id": "bb2f85ca92453642705f810a0409fa2a1589ff66",
+  "barcode": "8850338027895",
+  "name": "Tang Lychee",
+  "category": "Beverages"
+ },
+ {
+  "id": "10554dcc10687b8878ca7d859d90717f34854616",
+  "barcode": "7622300986728",
+  "name": "Tang Melon",
+  "category": "Beverages"
+ },
+ {
+  "id": "1235ce4954a0d011a864621e6f650595911f8f57",
+  "barcode": "8850338024580",
+  "name": "Tang Mixed Berries",
+  "category": "Beverages"
+ },
+ {
+  "id": "cb0093a8fc79b4030403eb7cf5d12eb644dc368c",
+  "barcode": "7622300559991",
+  "name": "Tang Orange 20g",
+  "category": "Beverages"
+ },
+ {
+  "id": "17444396c11ff21b0920d5467b9b5fa8ac4e78c3",
+  "barcode": "7622300601768",
+  "name": "Tang Pineapple 20g",
+  "category": "Beverages"
+ },
+ {
+  "id": "a155935368f7cca534fb166afa4e2d5b81ae241d",
+  "barcode": "7622210706768",
+  "name": "Tang Pomelo 20g",
+  "category": "Beverages"
+ },
+ {
+  "id": "8bc17f456b537b4e6bdf0358b710ae223d036b52",
+  "barcode": "7622300638078",
+  "name": "Tang Strawberry 20g",
+  "category": "Beverages"
+ },
+ {
+  "id": "3fb302ce12084101ff2240597517852e77aa72e8",
+  "barcode": "4800602026936",
+  "name": "Wilkins Distilled Bottle 330ml",
+  "category": "Beverages"
+ },
+ {
+  "id": "0953dc90201df700833abe5d695203b5809e86b1",
+  "barcode": "748485200668",
+  "name": "555 Fried Sardines Hot & Spicy 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "aaab52b0a95f025b574acb2873a3df03abd8b96e",
+  "barcode": "748485200675",
+  "name": "555 Fried Sardines Tausi 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "daa917e8a7ff33eead5550c21df9bf877098b25a",
+  "barcode": "748485300221",
+  "name": "555 Mackerel Salmon Style 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "be7408eb8ed782898ba1d550fef4756f703406ed",
+  "barcode": "748485200019",
+  "name": "555 Sardines in Tomato Sauce 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "6f88631d700e267d1c8aa96c8fb40b049200775d",
+  "barcode": "748485200026",
+  "name": "555 Sardines in Tomato Sauce Hot 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "158202021a8b7530fa89147b65d2b57a14511956",
+  "barcode": "748485200040",
+  "name": "555 Spanish Style Sardines 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "5d4e3b869b6191bbfff8f5b5d583846dbfeac7ef",
+  "barcode": "748485700014",
+  "name": "555 Tuna Adobo 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "839cf309af44526fb521e4c4ed59bce6e2cab613",
+  "barcode": "748485700021",
+  "name": "555 Tuna Afritada 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "fe092adda5c96931519bfdc0082a5c59dfb4d0d6",
+  "barcode": "748485700038",
+  "name": "555 Tuna Caldereta 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "97275f0f5e55317b37e11ea4eb4b2501de168c5e",
+  "barcode": "748485700083",
+  "name": "555 Tuna Flakes in Oil 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "13e7e1768367c491ea6a1dcfb9530d9e1c6ca382",
+  "barcode": "748485700052",
+  "name": "555 Tuna Hot & Spicy 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "8fa962edfd62d80714f26211c03c1bba22e7491d",
+  "barcode": "748485700045",
+  "name": "555 Tuna Mechado 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "c5d030c9855cd06ac43e44994f90199baae3db46",
+  "barcode": "748485700090",
+  "name": "555 Tuna Spicy Bicol Express 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "ac657458f5691a6fafc067c0669d935211507ed7",
+  "barcode": "748485701370",
+  "name": "555 Tuna Spicy Caldereta 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "c4c0ebf466bd66dbc1b5703d0f7477af2512acbc",
+  "barcode": "748485701387",
+  "name": "555 Tuna Spicy Paksiw 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "dfbb097dffdcd91da18b778a7e315d586b427df5",
+  "barcode": "748485800738",
+  "name": "Argentina Beef Loaf 150g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "51dfd404babd79680f4682e488cf98d63c6a9ef8",
+  "barcode": "748485800097",
+  "name": "Argentina Beef Loaf 170g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "8734802bc442b78367622fe06c969d01c072b801",
+  "barcode": "748485800110",
+  "name": "Argentina Beef Loaf 250g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "79720d35fa887d5168810fa85514b84dc44b95d1",
+  "barcode": "748485801803",
+  "name": "Argentina Corned Beef 100g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "e6669bb29b2f3be9bd2b61bbf622a1c1470672fa",
+  "barcode": "748485800431",
+  "name": "Argentina Corned Beef 150g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "65edc96d146769fcc64845b8d56b6e7a91519e83",
+  "barcode": "748485800011",
+  "name": "Argentina Corned Beef 175g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "a5424579af725fd8419936f4a7603bec29ca4908",
+  "barcode": "748485800035",
+  "name": "Argentina Corned Beef 260g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "abfa9b8bc26321f5c3ece720b33dc01dd2c3bb01",
+  "barcode": "748485804057",
+  "name": "Argentina Giniling 100g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "252ece11827930af410274ab46d62a1f264c7a65",
+  "barcode": "748485804064",
+  "name": "Argentina Giniling 250g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "e29cced54d7bd89f6f9cbd3a94f7a2660f3d448d",
+  "barcode": "748485801261",
+  "name": "Argentina Meat Loaf 100g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "7216a6b6a78c6ce4d626d7f4d0c62a6757f9ab7d",
+  "barcode": "748485801490",
+  "name": "Argentina Meat Loaf 150g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "b4fb88b0bb7e8825f9295e6e59ede29bc792bab7",
+  "barcode": "748485800233",
+  "name": "Argentina Meat Loaf 170g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "f5b929f88275462191b503645c7eb707b6728132",
+  "barcode": "748485800448",
+  "name": "Argentina Meat Loaf 250g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "ce80768cf63095ba2277fa666096ff67a98b0b40",
+  "barcode": "748485100401",
+  "name": "Century Tuna Flakes in Oil 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "0a2a0ea6834a0f3534d2feba7678a8bbd25b91aa",
+  "barcode": "748485100319",
+  "name": "Century Tuna Flakes in Oil 420g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "6eec0aa0e10c2415252fda3a59ea7c2bb79ac248",
+  "barcode": "748485100081",
+  "name": "Century Tuna Flakes in Oil Flat 180g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "8f1767bcdf9e051058b557ee72e16e3c5955846d",
+  "barcode": "748485102245",
+  "name": "Century Tuna Flakes in Oil Small 95g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "81d9c34e61f575796059363e9f0abdc8bde56de4",
+  "barcode": "748485100418",
+  "name": "Century Tuna Hot & Spicy 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "53742d7ce863581620aa4bb6585dcff2e7caf2f6",
+  "barcode": "748485100326",
+  "name": "Century Tuna Hot & Spicy 420g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "0d984a354c875a1f425a0c61f1f0426454cb20d8",
+  "barcode": "748485100098",
+  "name": "Century Tuna Hot & Spicy Flat 180g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "0da0c8d71109612ccd815ed1e95fcb87a92ae6ed",
+  "barcode": "748485102252",
+  "name": "Century Tuna Hot & Spicy Small 95g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "12c85dac2ee324929d788db3d63207b69cf7d473",
+  "barcode": "4800024123152",
+  "name": "Del Monte Fiesta fruit Cocktail 432g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "ff9d201293d52d1e910bf1c2e8301e02af08ce17",
+  "barcode": "4800024012326",
+  "name": "Del Monte Pineapple Slices 137g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "5ade8a1c121986b85999d2d99e2baee68d78a58a",
+  "barcode": "4800024562258",
+  "name": "Del Monte Pineapple Tidbits ",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "ae53d83e7335746882c93bf02c997e472a51b8bb",
+  "barcode": "4806534641391",
+  "name": "Ganado Mushrooms Pieces and Stems 425g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "134268675d9a4ea241dac037286cda3c2390bc16",
+  "barcode": "4806534640189",
+  "name": "Ganado Nata De Coco Classic 340g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "8cdd1e336c0637fd4b70e19bc26c48dacd4ae1e9",
+  "barcode": "4806534640141",
+  "name": "Ganado Nata De Coco Green Classic 340g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "cf01e2d2a3d3ca0cbeb97b4b3c2effca0feac00e",
+  "barcode": "4800249032604",
+  "name": "Highlands gold corned beef 150g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "a4cd8f2969e38aedde2243ddfb3379455daf9be5",
+  "barcode": "4800249032611",
+  "name": "Highlands gold corned beef 210g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "9e97ec0d01716355f5cc82917a8044b94212d83e",
+  "barcode": "4800249032628",
+  "name": "Highlands gold corned beef 260g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "694e156b0d9143ef766c5d85c4749e054954135a",
+  "barcode": "4800022100070",
+  "name": "Hunts Pork & Beans 175g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "707c66f7c1122eb4fd502724ee142ec5324f9a2c",
+  "barcode": "4800022100018",
+  "name": "Hunts Pork & Beans 230g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "c1a1229d02a1a41a86848cebe9808749c034eac1",
+  "barcode": "4806014000137",
+  "name": "Jolly Creamcorn sweet 425g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "6621e1181ff5d2d915fe2bf7e0b2c457dae9910a",
+  "barcode": "4806030202904",
+  "name": "Jolly Mushrooms Pieces and stems 100g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "8d7200c19fed01cea4901ea1e3911245f1f53245",
+  "barcode": "4806014000786",
+  "name": "Jolly Mushrooms Whole Champignons 198g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "49c76c700e696058686f81093531cd566f904efd",
+  "barcode": "4806014093290",
+  "name": "Jolly Mushrooms Whole Champignons 284g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "de648aea60ad15db25ae5b1711aee464078f2acd",
+  "barcode": "4806014092828",
+  "name": "Jolly Salted Black Beans 180g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "a9f2c15701c3fa978a27c66aa5c7e6f5368a27ed",
+  "barcode": "4806014001158",
+  "name": "Jolly Tropical Fruit Cocktail ",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "a7e74d75d0d5dca20c561a7ba33a7b915e2579e8",
+  "barcode": "4808680211251",
+  "name": "Knorr Crab and Corn 40g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "004b11b52b863f090777dd212c75887ccd4f413c",
+  "barcode": "4808680210957",
+  "name": "Knorr Crab and Corn 60g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "a66f3fe282c4447f5f5a45ef2b1ca6c5c26cc009",
+  "barcode": "4800888213082",
+  "name": "Knorr Cream of Mushroom 38g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "46dd1681e89cd56e701816e0f3794714839444fa",
+  "barcode": "4808680221250",
+  "name": "Knorr Cream of Mushroom 68g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "6ccb12200f5e74bc8b1a1441fe0b594d02b06443",
+  "barcode": "4800163001557",
+  "name": "Ligo Mackerel Salmon Style 425g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "13b87870e402972439ce679aea71ae7f16a60c04",
+  "barcode": "4800163443036",
+  "name": "Ligo Sardines Chili Added Red 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "27d1b99370259bac73bbd10e9861af3f04b66331",
+  "barcode": "4800163443043",
+  "name": "Ligo Sardines Green 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "c70616d233eead35128d6dc80b534323896e5687",
+  "barcode": "6902131112918",
+  "name": "Maling 170g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "1201aec3568ad760bfc3bf49324789c75d5162d0",
+  "barcode": "6902131112925",
+  "name": "Maling Canned Chicken Luncheon Meat 397g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "709c8b5cac3808cb43e298f7016802a0f130ff2a",
+  "barcode": "4807999000396",
+  "name": "Maling Pork Luncheon Meat 397g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "c884aaf736bb5fa9bd70a56ba26ab0ab961df317",
+  "barcode": "4806504713035",
+  "name": "Mega Prime Golden Sweet Cream Style Corn 425g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "52c157162b52a61459120a2a4d1ce2c119f991e9",
+  "barcode": "4806504710126",
+  "name": "Mega Sadines Chili Added Red 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "f562581b57e8cf15006ec6925e974867e10cd53f",
+  "barcode": "4806504710119",
+  "name": "Mega Sardines Green 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "93361a09c10e54869b0bf62462efca6464777d40",
+  "barcode": "4800058123456",
+  "name": "Philips Sausage 70g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "636ad2f639d3719ed02031633ecc1600dc1ffbf1",
+  "barcode": "4808887030037",
+  "name": "Purefoods Chinese Style lucheon Meat 350g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "f6904c4cc0d59b811436bfdffb33f3a0742c4700",
+  "barcode": "4808887030204",
+  "name": "Purefoods Chinese Style Luncheon Meat 165g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "ee000428142464472345af6970fe406960d7b68b",
+  "barcode": "4808887011296",
+  "name": "Purefoods Chunkee Corned Beef 150g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "aa28f8f91cb2cb863dd1dcfa7844c82cf669ddac",
+  "barcode": "4808887010992",
+  "name": "Purefoods Chunkee Corned Beef 190g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "64252312faa998a7a985e96336284d8003fc0849",
+  "barcode": "4808887010077",
+  "name": "Purefoods Corned beef 150g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "b07212024b6125f5caf1a4dcfa062709d8eb0200",
+  "barcode": "4808887010015",
+  "name": "Purefoods Corned beef 210g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "db120d60d87f1fe77404103140ae78f790a3209a",
+  "barcode": "4808887010022",
+  "name": "Purefoods Corned Beef 380g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "2d27817c1e0a96c201c35dea9792265ae7e75dde",
+  "barcode": "4808887012460",
+  "name": "Purefoods Corned Hot&Spicy 210g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "f6ca507a0ea62527ae2543f4fb69ed5c07749502",
+  "barcode": "4808887040012",
+  "name": "Purefoods Liver Spread 85g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "51ea798614d941a6c27599fc3334187f9abd87b7",
+  "barcode": "4808887030013",
+  "name": "Purefoods Lucheon Meat 230g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "d7564d422d9d95801645e9cd8a9d643f98d88c76",
+  "barcode": "4808887119480",
+  "name": "Purefoods Sizzling Sisig 150",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "45208cc7dd73367b353e53a05cd611b4f57561a6",
+  "barcode": "4808887000016",
+  "name": "Purefoods Vienna sausage 230g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "320e37d40e209114d1093ac85d3ca319a2844110",
+  "barcode": "4800017905802",
+  "name": "RAM Garbanzos Chick Peas 225g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "0b0ed96d4b854033d7a48de6616fe511074ff4ef",
+  "barcode": "4806525662183",
+  "name": "Relish Green peas 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "9dc34bc2519b2f8589259cf1fca69dce8bf3a60d",
+  "barcode": "4805885172004",
+  "name": "Reno Liver Spread 230g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "c2b0546447dc40c91f3e155c752203792f8a64d6",
+  "barcode": "4805885171007",
+  "name": "Reno Liver spread 85g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "39bdff1555fb35ca5d2a106549edde7964c6e1ef",
+  "barcode": "96785013014",
+  "name": "Saba Premium Mackerel 425g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "5b0c3b1e9f63070e5f4fd0561a69f143db035d6a",
+  "barcode": "96785013298",
+  "name": "Saba Seafood Mackerel 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "01106e49a2442cb23ae717becf1c65f2cff6f4f6",
+  "barcode": "96785013120",
+  "name": "Saba Seafood Mackerel 200g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "c72567baebb14a50168266cc04befb376816f6b5",
+  "barcode": "96785013113",
+  "name": "Saba Seafood Mackerel 425g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "7326512c6dde2963caff5224c6fe4f34c0808a4b",
+  "barcode": "96785010952",
+  "name": "Saba Seafood Squid in soy sauce with chili 425g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "a563be0ab7b30e1e61183e530bc61187cd58f805",
+  "barcode": "4800249006599",
+  "name": "San Marino Corned Tuna 100g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "9333c9260ca5d6723a30cb05094179e2b8fbcf6d",
+  "barcode": "4800249006612",
+  "name": "San Marino Corned Tuna 150g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "f7fb561093dc3de03ec4905e9c4c10ffe36927a4",
+  "barcode": "4800249006636",
+  "name": "San Marino Corned Tuna Chili 150g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "41d578601c40148bff1c1d186b164013412fc199",
+  "barcode": "4800249006674",
+  "name": "San Marino Corned Tuna Chili Flat 180g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "ef1c4c7a8c1c0c6283c74d96103d8f2bec2baede",
+  "barcode": "4800249008531",
+  "name": "San Marino Corned Tuna Chili Flat 85g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "7802e7b02d422a8509c8816e27c358c351dac348",
+  "barcode": "4800249006650",
+  "name": "San Marino Corned Tuna Flat 180g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "6080ecc9bacc09146b02fa3cd6e34b32065f8d11",
+  "barcode": "4800249008517",
+  "name": "San Marino Corned Tuna Flat 85g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "ad04e2154d9439fdd94470184937251d4bacaddf",
+  "barcode": "37600240345",
+  "name": "Spam Luncheon Meat 340g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "19d5678304474168e4593d6f01722ec142ab1df3",
+  "barcode": "4800217061001",
+  "name": "Temple Green Peas 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "1b7282355c11893246b7eb819534d4517d6613e8",
+  "barcode": "4800024558503",
+  "name": "Today's Mixed Fruit 432g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "d6f723f66084155d2633fa553a341e47b8697eb1",
+  "barcode": "4801668606544",
+  "name": "UFC Garden Fresh Mushroom Pieces & Stems",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "e8a3acc0751486b3d567ed778eef27c399723311",
+  "barcode": "4801668607480",
+  "name": "UFC Garden Fresh Whole Mushroom 198g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "2950b5f75e6fee53095d021fc74ff166b08dd387",
+  "barcode": "4801668606537",
+  "name": "UFC Garden Fresh Whole Mushroom 400g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "8d13a74f31f7885ef9301e0924d4127a66695583",
+  "barcode": "4801668606551",
+  "name": "UFC Golden Sweet Whole Corn Kernels 425g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "40845ab26f74d3061cb2fc81d76f2f95a7b6f00e",
+  "barcode": "4801668607473",
+  "name": "UFC Mushrooms Pieces and Stems 198g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "d08ef4b7b45778a7f65ef7a573be9910ed93bbea",
+  "barcode": "4801668606568",
+  "name": "UFC Young Corn cuts 425g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "8485e47b7da59b6c1ba4336fc9cfcf52d65eb3aa",
+  "barcode": "748485802060",
+  "name": "Wow Ulam Adobo 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "d8ce92033f10b901d808e64472ffb656ca2b3487",
+  "barcode": "748485802077",
+  "name": "Wow Ulam Afritada 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "7223f51fdf8ec1ff2ddc19613e6d717904a9fd6f",
+  "barcode": "748485802084",
+  "name": "Wow Ulam Caldereta 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "11c32e0282e329e2ca03df3fe531e086c8374577",
+  "barcode": "748485802091",
+  "name": "Wow Ulam Lechon Paksiw 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "f195a56fab9adb6cf5c282f12adf0406b3d5fc5d",
+  "barcode": "748485802220",
+  "name": "Wow Ulam Mechado 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "7a8c32c20193b7a1c215620817aae4228c1f2378",
+  "barcode": "748485802381",
+  "name": "Wow Ulam Menudo 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "5851eff04bf6b1d7ed6fe0ea792ac825c5c52b75",
+  "barcode": "4800527629083",
+  "name": "Young's Town Sardines Green 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "a9bbdbf8700db5d18cc933a82713b0f97366a522",
+  "barcode": "4800527123055",
+  "name": "Young's Town Sardines Spicy Red 155g",
+  "category": "Canned Goods"
+ },
+ {
+  "id": "dfc87f58ad6385243b6847eb15b155e81cf0c9d3",
+  "barcode": "9556183960026",
+  "name": "Instant Oatmeal 40g ",
+  "category": "Cereal/Breakfast"
+ },
+ {
+  "id": "1139265a39c003f53610f500884584299b3ab7a5",
+  "barcode": "4800361421638",
+  "name": "Koko Krunch 15g+5g",
+  "category": "Cereal/Breakfast"
+ },
+ {
+  "id": "a4fd6fba80d10c6c6993fc9347b15b8f7cb61680",
+  "barcode": "4902430463706",
+  "name": "Ariel Antibac 54g Twin jumbo pack",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "bc7b1faad48f281bce69f16e3a3a2a22a0002b51",
+  "barcode": "4902430583183",
+  "name": "Ariel Downy Floral Fashion",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "1c8efab6f4e8974cb6de601d69061286e5fcffe5",
+  "barcode": "4902430768917",
+  "name": "Ariel Oxy Bleach ",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "b821e383f03ac9a3651b49b432167b07c0d7cc54",
+  "barcode": "4902430764902",
+  "name": "Ariel Power Liquid Downy Floral Passion",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "425cd6943c2320b39488ad936bc8a2cbec5ba251",
+  "barcode": "4902430764858",
+  "name": "Ariel Power Liquid Sunrise Fresh",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "0759a3c11079632ea2f1a07c6a5010afe6a1e7c6",
+  "barcode": "4902430708234",
+  "name": "Ariel Sunrise Fresh",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "d87586ed3cda245998850e6d2ddcd6dcae627c06",
+  "barcode": "4902430473491",
+  "name": "Ariel Sunrise Fresh 565g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "78e3b7f2793a1695e9706a407603b40d80393e62",
+  "barcode": "4902430583169",
+  "name": "Ariel Sunrise Fresh 66g Twin jumbo pack",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "842e0e25d5eda738a8ac751f8b13e97247d39609",
+  "barcode": "4902430191821",
+  "name": "Ariel Super Bar 125g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "0d490cae94c0e2c7431b5929e85a332d09b89e83",
+  "barcode": "4902430473538",
+  "name": "Ariel with Downy Floral passion 555g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "62e9c5d181be62871a48c38ebf89ded4da920278",
+  "barcode": "4800888218964",
+  "name": "Breeze Anti Bacterial",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "74c1f2fae5be1a8b2967d9c469e0d67737a90c5c",
+  "barcode": "4800888207197",
+  "name": "Breeze Eco clean 70g ",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "099be665797dac5f3037e0e2fc080da41f981ea4",
+  "barcode": "8934868146582",
+  "name": "Breeze Frontload",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "4f97baa6df3216bd9b4ce19c76e0108b9a750d6a",
+  "barcode": "8934868155584",
+  "name": "Breeze Liquid Detergent Anti-Bacterial",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "0016da19ca65c157fdd43ab1926c6dda6c8b3538",
+  "barcode": "8934868137955",
+  "name": "Breeze Liquid Detergent Pink",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "4413c6a73e5f6b27f7c0bdac0166e5df7c0ce902",
+  "barcode": "4800888208651",
+  "name": "Breeze Rose Gold Perfume 66g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "6582afc00c7f18a1524b16b0a71cc2260d25c79c",
+  "barcode": "4800888202765",
+  "name": "Breeze w/ Echo Clean Technology",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "ba90d3c3178dfb93f9201b500b9412f0b5252909",
+  "barcode": "4806501707181",
+  "name": "Calla Bar Blue with Fabric Conditioner",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "7b7d8c9d0b49545ecaedb58dae42fb0c3557fdf7",
+  "barcode": "4806501709161",
+  "name": "Calla bar Floral Fresh with Fabric Conditioner",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "c3c4e89908cd2fce0cd11e95ff19f7886e649ba2",
+  "barcode": "4806501709185",
+  "name": "Calla Bar Summer Fresh with Fabric Conditioner",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "be97193665071caf4a407bea72ba63754fd312c7",
+  "barcode": "4806501709109",
+  "name": "Calla Floral Fresh",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "04be03030685d265fcced9ca4bea2e897974a45a",
+  "barcode": "4806501709123",
+  "name": "Calla with Fabric Conditioner Floral Fresh 100g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "0c75c3f4846129568578072e3162fe432691e8c1",
+  "barcode": "4806501709116",
+  "name": "Calla with Fabric Conditioner Floral fresh 400g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "78347c43e9c2a1f3bfc1f2b38ae32eec725e9e43",
+  "barcode": "4806501709246",
+  "name": "Calla with Fabric Conditioner Kalamansi Magic 100g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "65841fa1d475b5ff10b9f3ef8ddf4d6c27c8507e",
+  "barcode": "4806501709369",
+  "name": "Calla with Fabric Conditioner Rose Garden 100g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "007774fc5d8cbf674957b6a2a3f6c59859bc478c",
+  "barcode": "4806501709307",
+  "name": "Calla with Fabric Conditioner Summer Fresh 45g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "2da41f19d4ea57c08ee93a30a293b3fa3129a3ff",
+  "barcode": "4806501705569",
+  "name": "Champion Anti-Bacterial Sunny Fresh Scent",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "d58de80b40de50840637b2e951cfd529334a3516",
+  "barcode": "4806501708300",
+  "name": "Champion Antibacterial Fabri-con Blue Serenity 28ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "fba92082ebe2f5212399b7c8b7d97d088c582913",
+  "barcode": "4806501708508",
+  "name": "Champion Antibacterial Fabri-con Fresh Day 28ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "c3be1884e74f84f249fbb20f1c357ae041b0d791",
+  "barcode": "4806501708393",
+  "name": "Champion Antibacterial Fabri-con Fresh Day 84ml 3x Wash Sachet",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "e7f493d720d1c0254f9bb36c9266e00c5f2aa233",
+  "barcode": "4806501707105",
+  "name": "Champion Bar Blue Original",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "9baf3b7189b1c762264f8704018d5461725fc54f",
+  "barcode": "4806501706108",
+  "name": "Champion Bar Blue Original 130g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "788de25e6ff5aee5d6e52ee5ec70c181a404e928",
+  "barcode": "4806501706238",
+  "name": "Champion Bar Kalamansi Power 130g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "c7cadcd8aefbc119aa8004a075194d1d34be75a2",
+  "barcode": "4806501705309",
+  "name": "Champion Citrus Fresh 35g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "fb458246e4cf966cfb8dd1e87ffa40d316d47b81",
+  "barcode": "4806501705200",
+  "name": "Champion fabric conditioner Floral Scent",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "31a3d256eea98e06ceef07fc8ec7fb635eb2e809",
+  "barcode": "4806501705323",
+  "name": "Champion Kalamansi Power Citrus Fresh scent 105g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "13a6ff7dbf65e99c0ab0f3e06f1bcd5c69071768",
+  "barcode": "4806501705002",
+  "name": "Champion Original 40g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "af1a89b891634cde96dd5468fd8a2110efbc801d",
+  "barcode": "4800047847332",
+  "name": "Del Fabric Softener Blossom Fresh 33ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "8fea82924108af52bb307aa68794e34aa1330824",
+  "barcode": "4800047841378",
+  "name": "Del Fabric Softener Lavender Breeze 22ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "f52b5aeb73ccbd557fa17fdc5611a3aabe15ea2f",
+  "barcode": "4800047847349",
+  "name": "Del Fabric Softener Lavender Breeze 33ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "5219ef39bc5acc86ce8348b64b01016d046981a6",
+  "barcode": "4800047841088",
+  "name": "Del Fabric Softener Shower Fresh 22ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "a243cb16d3dea2da28563a122278cc701fe9a940",
+  "barcode": "4800047847240",
+  "name": "Del Forever Love 26ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "73759bf3ded8c299b09dd95c5fe135f7824e395a",
+  "barcode": "8934868053408",
+  "name": "Domex Ultra Thick Bleach Classic 140ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "438ed42b24db924ce0dcccbee5a408d7133b96e1",
+  "barcode": "8934868074533",
+  "name": "Domex Ultra Thick bleach Pink Power sachet 140ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "b5a7885ae241d576243d8c9736f0b29cd37e31e5",
+  "barcode": "4902430424264",
+  "name": "Downy Anti-Bac Kontra Germs Tripid Pack 66ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "0715b71aa79cc7a81c01f917ca4c579fbeab0044",
+  "barcode": "4902430832762",
+  "name": "Downy Antibac 2x Labahan 36ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "bf515628fbf2ea111791a89ce2e5c1eb1a0fd72f",
+  "barcode": "4902430346184",
+  "name": "Downy AntiBac 36ml 2x Labahan",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "3e42d47887140c7a199171f2cad71b290bd6c735",
+  "barcode": "4902430635370",
+  "name": "Downy AntiBac Kontra Kulob 66ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "b21bede00003f729d00f8ab6a6dff3ee362d5202",
+  "barcode": "4987176222558",
+  "name": "Downy Antibac Spring Blossom 22ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "809fc1050bd274af3f9ffae924343b1be17093df",
+  "barcode": "4902430729932",
+  "name": "Downy Blissful Blossom 20ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "3688a658a74ba4149d036119c264e256011c10e1",
+  "barcode": "4987176078209",
+  "name": "Downy french Lavender 20ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "af5279c4b7a5ae447069c8b80bd2f8699a2bb84d",
+  "barcode": "4987176078230",
+  "name": "Downy French Lavender 32ml 2x Labahan",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "7718ece2231d5f5f99b68419e99a0218ac81d08c",
+  "barcode": "4902430453295",
+  "name": "Downy Garden bloom 24ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "9999a6881df6cff3ffc8e460c1e98ab8101749c8",
+  "barcode": "4902430452694",
+  "name": "Downy Garden Bloom 38ml 2x Labahan",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "b7764156029962acbaa5b22ec48cddae2b83cd74",
+  "barcode": "4902430513074",
+  "name": "Downy Garden Bloom Tripid Pack 69ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "e363f678e2574b965c4422ee6a5a794c45dcf989",
+  "barcode": "4902430873710",
+  "name": "Downy Kontra Kulob 36ml 2x Labahan",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "5628bf4ac6841f80557b1424b2b1d32cbd8fc6ad",
+  "barcode": "4902430729925",
+  "name": "Downy Mystique 20ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "cf96dd3ab5841d4e4e4cf9746d66fb0c580c8741",
+  "barcode": "4902430727150",
+  "name": "Downy Mystique 32ml 2x Labahan",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "f8edf591c88b0f1bc416ab0a4e03cbe448707632",
+  "barcode": "4902430785495",
+  "name": "Downy Mystique Tri-pid 63ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "3cf64b385b302c0a7cd194b5d87c6d26510ada21",
+  "barcode": "4902430727143",
+  "name": "Downy Passion 32ml 2x Labahan",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "a1b24e3eb679f27ad5a8e3cae53db2e99664b9b2",
+  "barcode": "4902430424288",
+  "name": "Downy Passion Tri-pid pack 63ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "7df24ab605e03742671b182f95571dfe85832eab",
+  "barcode": "4902430346177",
+  "name": "Downy Sunrise 38ml 2x Labahan",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "51818d92c4512d506ee8fc5821a4448a19ad0c01",
+  "barcode": "4902430401845",
+  "name": "Downy Sunrise Fresh 24ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "b6492eca0f44cc98b18d5a5f01481586927ac10f",
+  "barcode": "4902430513081",
+  "name": "Downy Sunrise Fresh Tripid Pack 69ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "e3a1ebf9f89bd311667a8fdd3a026919e581d3a7",
+  "barcode": "4902430093729",
+  "name": "Joy Dishwashing Liquid Antibac Safeguard 250ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "84b47e777f68973ef3422fb5228152b644139dd3",
+  "barcode": "4902430093835",
+  "name": "Joy Dishwashing Liquid Kalamansi 250ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "6d1b027c420f45e5d32cd2757a59392bdec9fd92",
+  "barcode": "4902430790185",
+  "name": "Joy Dishwashing Liquid Kalamansi 40ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "936dd471af650ce7742b15afb42e738ef80178c0",
+  "barcode": "4902430093767",
+  "name": "Joy Dishwashing Liquid Lemon 250ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "91a10a770086b876b7bfd3298d804823794da2de",
+  "barcode": "4902430789974",
+  "name": "Joy Dishwashing Liquid Lemon 40ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "7354fb87bf61223c24bbfe12e90838ccd3ce4a3e",
+  "barcode": "4902430790208",
+  "name": "Joy Dishwashing LIquid Safeguard 40ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "68869eda0cbd5204af7826fefa253237217060eb",
+  "barcode": "4902430389556",
+  "name": "Joy Expert Anti-Back 36ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "26ccd58e8d1eea25557126bbf264452a344e76f4",
+  "barcode": "4902430389532",
+  "name": "Joy Kalamansi 40ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "ad3e3adb586a3fcf42e92689e417c0486ec18f8c",
+  "barcode": "4902430389563",
+  "name": "Joy Lemon 45ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "1a03794c3a445bb6c65e0db6083e68015337b68c",
+  "barcode": "4806527480082",
+  "name": "Perla Hypoallergenic Original Blue Laundry Soap Bar 95g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "c6392ae4edb81b82bfc929884574d3ed1e6ab128",
+  "barcode": "902430178259",
+  "name": "Perla hypoallergenic Original White Laundry Bar Soap 110g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "a583b4573e44eee6e93e396c0b8032f5ce1a453a",
+  "barcode": "4902430178273",
+  "name": "Perla Hypoallergenic Papaya Laundry soap Bar 110g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "b7623dff30e0a9a86d2cbbef4ed8ac3dd1bb9e56",
+  "barcode": "4800045310050",
+  "name": "Pride All Day fresh Antibacterial 40g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "6e662973ab2b1a65cfe2de02914189a752ed7e14",
+  "barcode": "4800045350018",
+  "name": "Pride fabric Conditioner Sakura Blossom 40g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "f3849fbd22a7e11d5706689659e881ecf5ac6bfa",
+  "barcode": "4800045350025",
+  "name": "Pride with fabric Conditioner Sakura Blossom 500g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "edc01924ac0c1c750ab8d0f4884084f036e6a0a9",
+  "barcode": "4800045310043",
+  "name": "Pride with Stain away Formula 40g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "18a86a63b26f5720eb918278820339f288c86934",
+  "barcode": "4800045310012",
+  "name": "Pride with stain Formula 500g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "3759c070b4d14337fcb9e3f5a036dab700c65e82",
+  "barcode": "4800017945600",
+  "name": "ShineMaster Premium Paste wax Colorless",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "4279a3205c74610791ad5818c0f8386845cd045c",
+  "barcode": "4800045310241",
+  "name": "Smart Anti Bacterial Dishwashing Paste Kalamansi scent 200g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "a69174b05bd230a4d29d7c42cabf2aa2b5831a29",
+  "barcode": "4800045310173",
+  "name": "Smart Anti-Bacterial Dishwashing Paste lemon Scent 200g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "74a4830ae81686ad30154c0ec00a67939fc08983",
+  "barcode": "4800045320103",
+  "name": "Starwax Natural Paste Floor Wax",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "4e9147123a55e527508c0f85dc2646636800c06d",
+  "barcode": "4800045320028",
+  "name": "Starwax Red dye wax ",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "5190f95bf6d3b995cd195dc733c99f1cbc322223",
+  "barcode": "4800888218940",
+  "name": "Surf Anti-Bacterial 60g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "41477435090d013e94796a8d99c37a179d4c4989",
+  "barcode": "4800888219343",
+  "name": "Surf Bar Antibacterial 120g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "b5ebf84a637fbea922da6f736fe44f10666963a1",
+  "barcode": "4800888136671",
+  "name": "Surf Bar blossom Fresh 120g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "cf01aff925f7dcb08311252de48a24b0c4d10b85",
+  "barcode": "4800888190970",
+  "name": "Surf Bar Cherry Blossom 120g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "e7414f8e3fc5088c08434f2546a90fe18b48c547",
+  "barcode": "4800888136749",
+  "name": "Surf Bar Kalamansi",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "bd6f441ee644e8d09f5bc16484e2db2a81b7d2ca",
+  "barcode": "4800888136732",
+  "name": "Surf Bar Kalamansi 120g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "69092c33be3ef187d467e62fef4bde785a8859a0",
+  "barcode": "4800888199119",
+  "name": "Surf Bar Puple Blooms 120g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "25f2695e9b1aed860c343ba3a97584046b93a446",
+  "barcode": "4800888136770",
+  "name": "Surf Bar Sun fresh 120g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "4a5949fea9d693b38c5fa128cac656487fe62dfb",
+  "barcode": "4800888151827",
+  "name": "Surf Calamansi 57g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "5bb0cd3e67822774c1996e8e176fab9644bc5aa6",
+  "barcode": "4800888189813",
+  "name": "Surf Cherry Blossom 1.1kg",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "379287a3168cce0a1bc71cfe82822b8c15abdfca",
+  "barcode": "4800888221056",
+  "name": "Surf Cherry blossom 65g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "d5c67384a845c2615c89c25292fd5ff4cd6121e0",
+  "barcode": "4800888189806",
+  "name": "Surf Cherry Blossom 70g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "85808a2f1984d389f2ea8dfa557c8e301a7afeef",
+  "barcode": "8934868139393",
+  "name": "Surf Fabric Conditioner Antibacterial 25ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "9917e2720dbd526a4eedddb4754144b6bff7e934",
+  "barcode": "8934868139362",
+  "name": "Surf Fabric Conditioner Charcoal Fresh 25ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "afa63a4deacf483bb5496e125129abf57e6434eb",
+  "barcode": "8934868094982",
+  "name": "Surf Fabric Conditioner French Perfume25ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "0b3d7c395248a1581189a4d6d9388231b71d3400",
+  "barcode": "8934868110170",
+  "name": "Surf Fabric Conditioner Luxe Perfume",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "3519e55a49a7f1f5d75dca35c5bf1faaad480f39",
+  "barcode": "8934868115915",
+  "name": "Surf Fabric Conditioner Luxe Perfume 40ml 2Labahan",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "05ea951f555cc9db36deabd9fd81aff2106f11a7",
+  "barcode": "8934868125211",
+  "name": "Surf Fabric Conditioner Magical Bloom",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "ca253c5f7710d2164ec6b1ef7133c1e6947b4064",
+  "barcode": "8934868125228",
+  "name": "Surf Fabric Conditioner Magical Bloom 40ml 2Labahan",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "cc00abcd75423e2e97e2776a5a1ad11618de9fdd",
+  "barcode": "4800888183804",
+  "name": "Surf Powder Rose Fresh 65g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "04bbb763858182a7737485ab3f9940965d6ef11e",
+  "barcode": "4800888218544",
+  "name": "Surf Powder Sun Fresh 65g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "e1b3e3f76a372e7a5f3a1b0a8963a3e20737e917",
+  "barcode": "4800888199133",
+  "name": "Surf Purple Bloom 65g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "3335b2bbb779aaf610216ab236243a8c47bca23a",
+  "barcode": "4800888136787",
+  "name": "Surf Sun Fresh",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "dbf44c5603e7cabaeffa8c881433777c0c52b765",
+  "barcode": "4800888151834",
+  "name": "Surf Tawas 57g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "368af65ba84fa59ea6cf36121503db6583a2be00",
+  "barcode": "4800888223401",
+  "name": "Surf Ultra Power Liquid Cherry Blossom 64ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "b369e544b84410451c391074200fe5b7d24ad05e",
+  "barcode": "4800888223395",
+  "name": "Surf Ultra Power Liquid Rose Fresh 64ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "9c2357971d8fbf070abc4661a58e1745fb1b510e",
+  "barcode": "4902430411509",
+  "name": "Tide Bar with Downy Garden Bloom",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "ee66279156df4664fd7e9d59d43e3a9bbcf13575",
+  "barcode": "4902430831406",
+  "name": "Tide Perfect Clean Original Fresh",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "ee43dc8685b2c5585c15dc180ff4c44111dc8840",
+  "barcode": "4902430831338",
+  "name": "Tide Perfect Clean w/ Downy Perfume Fantasy",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "354b5cd8b46615d84a7ba9570df230abee850210",
+  "barcode": "4902430278096",
+  "name": "Tide Ultra Nature Fresh Bar",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "854a4598e8e6e891540aa71098ae4ad30da2d39b",
+  "barcode": "4902430431156",
+  "name": "Tide Ultra Nature Fresh Taba bar",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "4de60ee89292eaac34bdc19c22f0584a728cf26c",
+  "barcode": "4902430800846",
+  "name": "Tide with Freshness of Downy Perfume Fantasy Taba bar",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "17c8847c78da159bed05939783d6df24542e9f20",
+  "barcode": "8998866801614",
+  "name": "Wings Solve Calamansi Clean",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "e36a489e746fe8bd50ed9aca1a79e5096bda52c5",
+  "barcode": "8998866803564",
+  "name": "Wings Total Care With Fabcon",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "eef34d76919669ce26db4a0302bc801aa730479d",
+  "barcode": "8998866605076",
+  "name": "Wings Total Care with Laundry Sanitizer",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "9ae8dc03955196f8c20a1afdb89d87ebcfd0f0bf",
+  "barcode": "4800147201720",
+  "name": "Zim Cleanser 150g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "a26b0d2b7310f5705b15f0a74096ff03f8c32d2a",
+  "barcode": "4800147200013",
+  "name": "Zim Cleanser Floral Scent 350g",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "51852a5d4b60617212cedcf085d32532e2988563",
+  "barcode": "4800047841767",
+  "name": "Zonrox Colorsafe Blossom fresh 30ml",
+  "category": "Cleaning Supplies"
+ },
+ {
+  "id": "d5b558fc69f19bc700c0379990aa959955e10228",
+  "barcode": "4808680027159",
+  "name": "Best Food's Mayo Magic All Purpose Dressing 220ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "42e9b09a316d0af5b6b409a5600a7382ebf2cb7a",
+  "barcode": "4808680652757",
+  "name": "BestFoods Mayo Magic all Purpose dressing 80ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "13a6be117f3eefb1d519e5cace31f415434a154a",
+  "barcode": "4801668501030",
+  "name": "Datu Puti Patis Flavor bottle 350ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "8779359975bb91398a17c617eccbce70522920ff",
+  "barcode": "4801668600542",
+  "name": "Datu Puti Patis Flavor sachet 150ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "bf1be64f36f54c1beb93e6d973f0efe3f7507dc5",
+  "barcode": "4801668500262",
+  "name": "Datu Puti Soy Sauce Bottle 350ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "eed880088327880ab0cfef0e4d4b25f232502a1c",
+  "barcode": "4801668602218",
+  "name": "Datu Puti Soy Sauce sachet 100ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "43ff29e1a4b8c73cea0a32e20dce3aa9aaa0903f",
+  "barcode": "4801668600832",
+  "name": "Datu Puti Soy Sauce sachet 340ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "a6a010d84e7c08cf3f102cf9cd06ace011e4dd47",
+  "barcode": "4801668100103",
+  "name": "Datu Puti Vinegar bottle 350ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "13edccb7f6587c45c01f5b5369ade285814182af",
+  "barcode": "4801668602225",
+  "name": "Datu Puti Vinegar sachet 100ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "a30bd39b63439dba2fc622f5036dc0c595035fda",
+  "barcode": "4801668602027",
+  "name": "Datu Puti Vinegar sachet 200ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "dcdb293661245ea21db9d731b514e09267392525",
+  "barcode": "4800024580016",
+  "name": "Del Monte Filipino Style Spaghetti sauce 500g",
+  "category": "Condiments"
+ },
+ {
+  "id": "367909ba34b406888899edb3f42cb3bf672746b9",
+  "barcode": "4800024575500",
+  "name": "Del Monte Filipino Style Spaghetti Sauce 900g",
+  "category": "Condiments"
+ },
+ {
+  "id": "da433061e825c6de02f58a0da662af7f107398a3",
+  "barcode": "4800024013477",
+  "name": "Del Monte Original blend Ketchup bottle 320g",
+  "category": "Condiments"
+ },
+ {
+  "id": "382eced86427ecabf5a4c2a793bdc281a62882d6",
+  "barcode": "4800024577122",
+  "name": "Del Monte Original Blend Ketchup with Resealable Cap 320g",
+  "category": "Condiments"
+ },
+ {
+  "id": "61ea2ba5ca9806616a855c8d5da979fb68bd53dd",
+  "barcode": "4800024555496",
+  "name": "Del Monte Original Style Tomato Sauce",
+  "category": "Condiments"
+ },
+ {
+  "id": "41f4062b24eafc9cb566e1ce134231eb8a1a24ac",
+  "barcode": "4800024579997",
+  "name": "Del Monte Sweet Style Spaghetti sauce 500g",
+  "category": "Condiments"
+ },
+ {
+  "id": "b29dbf21310fa986a185ab40821962d3aeeca0c7",
+  "barcode": "4801668604045",
+  "name": "Jufran Sweet Chili 90g",
+  "category": "Condiments"
+ },
+ {
+  "id": "0ef395a2071d93776f7d588645a9211f9bf7a166",
+  "barcode": "4801668300039",
+  "name": "Jufran sweet chili bottle 330g",
+  "category": "Condiments"
+ },
+ {
+  "id": "5fd6c9ca0bac36b363036aabb18c34490d9e0c5b",
+  "barcode": "4901515119613",
+  "name": "Kikkoman Soy Sauce All Purpose Seasoning 150ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "2f00f21017095793e18634ac41b318453ab77494",
+  "barcode": "4808680230764",
+  "name": "Knorr Liquid Seasoning Original 130ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "3d4797100998570567fa2a8118482a5026e911cf",
+  "barcode": "4800888225245",
+  "name": "Knorr Liquid Seasoning sachet 12ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "0bc5a81cc62c8ab4711ec93577c12542472b7656",
+  "barcode": "4800888607096",
+  "name": "Lady's Choice Bacon Spread 27ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "e7a69e2ea0ba323c639cecad5c3d75e28880dd76",
+  "barcode": "4808680651002",
+  "name": "Lady's Choice Bacon Spread 80ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "e3b363c30b75343edf2352ca3aed3360d65d020a",
+  "barcode": "4800888607119",
+  "name": "Lady's Choice Chicken Spread 27ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "0a3ff1a998d6fc469426ae15863c9abf16d5491b",
+  "barcode": "4808680022017",
+  "name": "Lady's Choice Chicken Spread 80ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "6d8d81d7a3af2a4015c9f9e915b98afb2872ba2d",
+  "barcode": "4800888602275",
+  "name": "Lady's Choice Chicken Spread sachet 220ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "f4e4938fd438e273553bfa6fab853499a4196bae",
+  "barcode": "4800888602282",
+  "name": "Lady's Choice Ham Spread 220ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "0488d4070dd0e6783ffbfad3145dc3367a3c7c76",
+  "barcode": "4800888260987",
+  "name": "Lady's Choice Ham Spread 27ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "b29560d68ea8fb4763d5bc82fdff65a64147fc75",
+  "barcode": "4808680651019",
+  "name": "Lady's Choice Ham Spread 80ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "9d51ed8238d41176fd4b78b2754a1ce332d48a83",
+  "barcode": "4800888607126",
+  "name": "Lady's Choice Real Mayonaise 27ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "86ce4361975135ac536cde6248c996fa79ed0af9",
+  "barcode": "4808680021355",
+  "name": "Lady's Choice Real Mayonaise 80ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "53c8e97988e42b7fedcc4bcf7b9a1147cdb9e079",
+  "barcode": "4800888602268",
+  "name": "Lady's Choice Real Mayonnaise 220ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "a797c7a516eee972fa69494030b1736cd6414346",
+  "barcode": "4800888602299",
+  "name": "Lady's Choice Sandwich Spread 220ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "bd36a270230692b91dbfe2fc491dde947567202d",
+  "barcode": "4808680020754",
+  "name": "Lady's Choice Sandwich Spread 80ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "98c8e3862ff38ecf68cd3ba2a079f757860d317f",
+  "barcode": "4808680651026",
+  "name": "Ladys Choice Tuna Spread 80ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "3d6cfb20ba774293ce20f6bb748238ac2c80bd79",
+  "barcode": "4804888999694",
+  "name": "Lorins Patis bottle 350ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "95e06e80bd06b20e25e6ba744d22afbc60295bf6",
+  "barcode": "4804888999342",
+  "name": "Lorins Patis Sachet 150ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "0c07cbdc7c0f8e8b44b3444d2fa2b0833c78bfbb",
+  "barcode": "4804888809474",
+  "name": "Mama Sita's Oyster Sauce sachet 30g",
+  "category": "Condiments"
+ },
+ {
+  "id": "dbfb27cacc1639da9ceb7d1d3c3f03e78f0506ea",
+  "barcode": "4806512023539",
+  "name": "Mama Sitas Oyster Sauce sachet 150g ",
+  "category": "Condiments"
+ },
+ {
+  "id": "1825f14e905563b3faf6dbcb7154c8fcb0bb83ce",
+  "barcode": "4801668100264",
+  "name": "Mang Tomas All around sarsa 325g",
+  "category": "Condiments"
+ },
+ {
+  "id": "28462334ac0ed5cf40671eb44d7557c0b23c6a85",
+  "barcode": "4801668100271",
+  "name": "Mang Tomas All Around Sarsa 550g",
+  "category": "Condiments"
+ },
+ {
+  "id": "bd9d6e1e106226f5c9751520cd6d5a0c36b89a72",
+  "barcode": "4801668600641",
+  "name": "Mang Tomas All Around Sarsa sachet 100g",
+  "category": "Condiments"
+ },
+ {
+  "id": "5e87616f299eaf222b5670b317e68a8704d556a5",
+  "barcode": "4801668100288",
+  "name": "Mang Tomas Siga 325g",
+  "category": "Condiments"
+ },
+ {
+  "id": "e0dae6f98cbeb75dc4e08951ae6711f682f3befa",
+  "barcode": "4801668606117",
+  "name": "Mang Tomas Siga Hot&spicy All Around Sarsa 80g",
+  "category": "Condiments"
+ },
+ {
+  "id": "415e5c7cf7437f428319b066d193c2e6d06b4d65",
+  "barcode": "4800344001413",
+  "name": "Silver Swan soy sauce bottle 350ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "41d7a1a0302f9c65a5ba269676c7ec45e5fbfeea",
+  "barcode": "4800344001949",
+  "name": "Silver Swan Soy Sauce sachet 200ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "ecf7bd72ecd02cbec192f8ce45b1e1d6969012f9",
+  "barcode": "4800344004940",
+  "name": "Silver Swan Sukan Puti sachet 200ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "e581809636b41a4b499c78858a9e17e3c96dc3fd",
+  "barcode": "4801668606865",
+  "name": "The Original Mafran all Purpose Dressing Orange 200g",
+  "category": "Condiments"
+ },
+ {
+  "id": "3f345274d12948828164058034caa00ae989e4a2",
+  "barcode": "4801668607329",
+  "name": "The Original Mafran All purpose Dressing White 200g",
+  "category": "Condiments"
+ },
+ {
+  "id": "a31cca652e9fcc5d24fc73277c8d31a8c46e0d08",
+  "barcode": "4801668609507",
+  "name": "UFC All purpose Dressing 200g",
+  "category": "Condiments"
+ },
+ {
+  "id": "21babe1555fcdc2a154561e7f6cc9dec7258ef39",
+  "barcode": "014285000075",
+  "name": "UFC Banana Catsup 530g",
+  "category": "Condiments"
+ },
+ {
+  "id": "d841d9bb20f15d617c40f84d44556986e9c8388b",
+  "barcode": "014285000051",
+  "name": "UFC Hot and Spicy Banana ketchup bottle 320g",
+  "category": "Condiments"
+ },
+ {
+  "id": "0f3ea85b6206f3bdf55cedf52378725559597503",
+  "barcode": "014285003229",
+  "name": "UFC Spicier Blend Hot Sauce 100ml",
+  "category": "Condiments"
+ },
+ {
+  "id": "0d812ff64df581d032c556aef8fdb6f0db693f75",
+  "barcode": "014285000891",
+  "name": "UFC Sweet Chili Sauce bottle 340g",
+  "category": "Condiments"
+ },
+ {
+  "id": "870a7277abbe4c31489c50a8b91863a6c0791054",
+  "barcode": "4801668604038",
+  "name": "UFC sweet chili sauce sachet 90g",
+  "category": "Condiments"
+ },
+ {
+  "id": "175792670c530ce5371d38f02702a880f01ffe5d",
+  "barcode": "014285001935",
+  "name": "UFC Sweet Filipino Style Spaghetti Sauce with Parmesan cheese 1kg",
+  "category": "Condiments"
+ },
+ {
+  "id": "0b18b3f8e0d607e29be3f2d88c2c3510cb8830ee",
+  "barcode": "014285002413",
+  "name": "UFC Sweet Filipino Style Spaghetti sauce with Parmesan Cheese 250g",
+  "category": "Condiments"
+ },
+ {
+  "id": "dd4ab98eb87d94de60f87a657e67da0ceb865ba2",
+  "barcode": "014285003892",
+  "name": "UFC Sweet Filipino Style Spaghetti sauce with Parmesan Cheese 500g",
+  "category": "Condiments"
+ },
+ {
+  "id": "1d675c28e51a2890727fbb08af682be842f7787b",
+  "barcode": "014285002789",
+  "name": "UFC Tamis anghang Banana Catsup 100g",
+  "category": "Condiments"
+ },
+ {
+  "id": "8cfae34ff3d98a53fd44fd3ebb8afe5f59ea99d8",
+  "barcode": "014285003656",
+  "name": "UFC Tamis Anghang Banana Catsup 200g",
+  "category": "Condiments"
+ },
+ {
+  "id": "b032021f3c5b6acd305850063d6c1f898e86cf79",
+  "barcode": "014285000068",
+  "name": "UFC Tamis anghang Banana Catsup bottle 320g ",
+  "category": "Condiments"
+ },
+ {
+  "id": "918c2dfd4cc4a1c3c74c8112dc42a603f00864cd",
+  "barcode": "4800575110151",
+  "name": "Alaska Classic evaporated Filled Milk",
+  "category": "Dairy"
+ },
+ {
+  "id": "daf02ee79f01be0eadda0e287b3e667ab62520fb",
+  "barcode": "4800575120167",
+  "name": "Alaska Classic Sweetened Condensed filled Milk 208g",
+  "category": "Dairy"
+ },
+ {
+  "id": "ac8f097246ffe24ff8987e6390e99f27f07e3e10",
+  "barcode": "4800575130166",
+  "name": "Alaska Condensada Sweetened Condensed Creamer 206g",
+  "category": "Dairy"
+ },
+ {
+  "id": "9276ded4addc516732f88a4cb9095ae2e6d2df65",
+  "barcode": "4800575140370",
+  "name": "Alaska Evaporada 360ml",
+  "category": "Dairy"
+ },
+ {
+  "id": "ac7b1f315323e1803a0a1187bdc98a0b84b68df8",
+  "barcode": "4800575142169",
+  "name": "Alaska sweetened condensed creamer sachet 38g",
+  "category": "Dairy"
+ },
+ {
+  "id": "1bfcf13cda6f9114f45bef17fd0380c21c205618",
+  "barcode": "4800575884502",
+  "name": "Alpine Reconstituted Evaporated Full Cream Milk 140ml",
+  "category": "Dairy"
+ },
+ {
+  "id": "c0953613b0e3e2bf08f42eee1d91b7ffbddbf4bd",
+  "barcode": "748485400808",
+  "name": "Angel Condensada Sweetwned Condensed Creamer 380g",
+  "category": "Dairy"
+ },
+ {
+  "id": "8e28d2686a4a26830b0de6e95919f912fed44768",
+  "barcode": "7622210895097",
+  "name": "Cheese Whiz Original 24g",
+  "category": "Dairy"
+ },
+ {
+  "id": "dfe28eb872d0b7ba8e7d726fb829b1479beafb7b",
+  "barcode": "7622210958716",
+  "name": "Cheez Whiz Pimiento 24g ",
+  "category": "Dairy"
+ },
+ {
+  "id": "39adf648646dceddbb87492b114a64506724d37e",
+  "barcode": "4800575144958",
+  "name": "CowBell Evapsarap 360ml",
+  "category": "Dairy"
+ },
+ {
+  "id": "437b5e3ac47b2246cc14d28138757ca78e6c2c91",
+  "barcode": "7622210892126",
+  "name": "Eden Cheese Sulit Pack 45g",
+  "category": "Dairy"
+ },
+ {
+  "id": "1a72cd672539350dbd30a72bebc2ba1d70b9e031",
+  "barcode": "4808647020094",
+  "name": "Eden Original 160g",
+  "category": "Dairy"
+ },
+ {
+  "id": "e6737294371e6722e6c7bec5277e67bbd3715b0b",
+  "barcode": "4808647020100",
+  "name": "Eden original 430g 160",
+  "category": "Dairy"
+ },
+ {
+  "id": "ed32bfd21093d25159bae4119ce9837bea5d4613",
+  "barcode": "4806516763639",
+  "name": "Jersey All purpose cream 250ml",
+  "category": "Dairy"
+ },
+ {
+  "id": "e8e7356bf300c568bcb3aacec450db8d2c7b028b",
+  "barcode": "4806516764537",
+  "name": "Jersey Creamysada 370ml",
+  "category": "Dairy"
+ },
+ {
+  "id": "af3e215fa26a87950d5d0b07d61888593adf679a",
+  "barcode": "4806516764988",
+  "name": "Jersey Durian Flavor Sweetened Condensed Creamer 390g",
+  "category": "Dairy"
+ },
+ {
+  "id": "5ccc688c5757bf1599a7609c9b64f033573186d8",
+  "barcode": "4806516763301",
+  "name": "Jersey Full Cream Milk 1liter ",
+  "category": "Dairy"
+ },
+ {
+  "id": "bf8020a38345302c59fdf6b9c670142da0db2632",
+  "barcode": "4806516762533",
+  "name": "Jersey Gold Evaporated Filled Milk 370ml",
+  "category": "Dairy"
+ },
+ {
+  "id": "dbd8b43100ca417f298fb2b67d829a74feb66c5c",
+  "barcode": "4806516762403",
+  "name": "Jersey Mango Flavor Sweetened Condensed Creamer 390g",
+  "category": "Dairy"
+ },
+ {
+  "id": "57ede70ca1dc805879ce8c2612eb165c8f6ce043",
+  "barcode": "4800575425019",
+  "name": "Krem-Top Coffee creamer 80g",
+  "category": "Dairy"
+ },
+ {
+  "id": "a903d6a0100fbbb521e51fe3e450a976853d956e",
+  "barcode": "4800361409537",
+  "name": "Nestle All Purpose Cream 125ml",
+  "category": "Dairy"
+ },
+ {
+  "id": "51825b09819698904ab88ddea853fdc912592a18",
+  "barcode": "4800361061322",
+  "name": "Nestle All purpose cream 250ml",
+  "category": "Dairy"
+ },
+ {
+  "id": "58da4be1a358b47403f166abc97ce1c4c36a980b",
+  "barcode": "48025515",
+  "name": "Nestle Coffee Mate Original 5g",
+  "category": "Dairy"
+ },
+ {
+  "id": "2828a7efede0030ea6171838fc69d2845068aaba",
+  "barcode": "4800361420730",
+  "name": "Nestle Coffee Mate The Original 80g",
+  "category": "Dairy"
+ },
+ {
+  "id": "75cecb9545891d7369f45a93205d50e1ef14548e",
+  "barcode": "4800056191020",
+  "name": "Ok Cheese 500g",
+  "category": "Dairy"
+ },
+ {
+  "id": "d6fca8aaa54a7f49c87e2a5a2f3bea54c0d9c8b9",
+  "barcode": "4805358245150",
+  "name": "Star Margarin Classic 30g",
+  "category": "Dairy"
+ },
+ {
+  "id": "4cc6696143fc57cd80bcce21e749973b0624b860",
+  "barcode": "4800204002048",
+  "name": "Betadine wound Solution ",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "42aef672c0124ff3b2b13c61b148995342c66c2d",
+  "barcode": "4800011115245",
+  "name": "Bioderm Family Germicidal Pristine soap sachet 90g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "866a8e9b9b6755939c3524fe95aea9a449116fc6",
+  "barcode": "4800011113944",
+  "name": "Bioderm Family Germicidal Soap Coolness sachet 90g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "7d2fb1e34b635f3d71bf7fa68381fd3c615002e5",
+  "barcode": "4800011115269",
+  "name": "Bioderm Family Germicidal Soap Pristine 135g box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "630266482d8f6645e736ebbcecefbf03433d061e",
+  "barcode": "4800011795331",
+  "name": "Bioderm Family Germicidal Soap Pristine sachet 60g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "0343e167f8c32899b6a82f08de165d8649d57453",
+  "barcode": "4800011782805",
+  "name": "Bioderm Family Germicidal Soap with Vita Oil+ Vit. E Bloom sachet 60g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "b1b9f633d4bf912a4df370c52ef4e693dc636d2f",
+  "barcode": "4800011114262",
+  "name": "Bioderm Family Germisidal Soap Freshen 135g box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "2387895120315fddee4f1d9b9fea2d044d190dff",
+  "barcode": "4800011113968",
+  "name": "Bioderm Germicidal Soap Coolness 135g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "10f740bca3ee7b22842ed8d6caa96348e127c9e8",
+  "barcode": "4800011115061",
+  "name": "Bioderm Germicidal Soap with Vita Oil+ Vit. E Bloom 135g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "447fc45cf6b705473b1d5d5293830c1e190f6e55",
+  "barcode": "4802288802101",
+  "name": "Care Adult Diaper",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "de1ea56d5beaba3a3bd31ccde78d7074f363b856",
+  "barcode": "4800488960669",
+  "name": "Charmee Feminine pads 12pads no wings",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "e82ceb28b4cfe2d5a5ee1c776bd4fc17e965b9b7",
+  "barcode": "4800488011477",
+  "name": "Charmee Feminine pads All night plus with Back leak Protection 4pads",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "c3291494d8fcffc9055591202ceb8ebc8b36b9d9",
+  "barcode": "4800488100119",
+  "name": "Charmee Feminine Pads Cottony with Wings 8+1 pads",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "0fbf79ecd67710e3b2258a6f6620bd29715de238",
+  "barcode": "4800488960201",
+  "name": "Charmee Feminine pads DryNet with Wings 8+1 pads",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "9d83493c3a84af869060b55722c4bdbaa680a454",
+  "barcode": "4800488958529",
+  "name": "Charmee Feminine pads Light 8pads with wings",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "f307475f9b6c91e6b64b31355f3180687eda099c",
+  "barcode": "4800488011484",
+  "name": "Charmee Feminine pads with Leak Control Channels Non Wings Pink",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "88d050fe713d0e08a73d3f0dc41e68b0aa305353",
+  "barcode": "4800488011415",
+  "name": "Charmee Feminine Pads with Leak Control Channels With Wings Yellow",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "a1a7da76cad13f07a7f003244f423aadefa02ee7",
+  "barcode": "4800488100089",
+  "name": "Charmee Pantyliners Breathable 20 Individually Wrapped Pantyliners Green",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "8b9f06908e0586674fcbe064a01c7d8488d7de57",
+  "barcode": "4800488011323",
+  "name": "Charmee Pantyliners Breathable 8 Individually Pantyliners Blue",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "c9175488a647a8f1db51da245d4f657092bca8e9",
+  "barcode": "4800488100072",
+  "name": "Charmee Pantyliners Breathable 8 Individually Pantyliners Green",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "8dc58c6a08d3b705428a091c8d7758eb8f3f7196",
+  "barcode": "4800488100058",
+  "name": "Charmee PantyLiners Breathable 8 Individually Pantyliners Pink",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "bce6fbd3f94502e8131a3f27034d68763aae7a66",
+  "barcode": "4800888151704",
+  "name": "Clear Men Cool Sport Menthol 12ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "9d488514f5bf482f2d47d3cfd3cf70264e80c456",
+  "barcode": "4800888141194",
+  "name": "Clear Shampoo Complete Soft Care 13ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "56dbed3c87216d0103b475070e5784b0767df556",
+  "barcode": "8999999556280",
+  "name": "Closeup Cool Mint 2x10g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "d7a0fcd03f270be1511e636af68167b783bc778c",
+  "barcode": "4800888147288",
+  "name": "Closeup Red Hot 2x10g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "33f589b68c794dc8bf507b3ad1526d24e1b75b94",
+  "barcode": "4800888113474",
+  "name": "Closeup Red Hot 95ml Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "c98806dc2612e89d861dacccb83ec05ea45a2ccf",
+  "barcode": "8850006325230",
+  "name": "Colgate Cool Mentol Fresh 22g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "fb082d1bae651b3e85615a2908baf05e90ed77da",
+  "barcode": "8850006323670",
+  "name": "Colgate cool Methol fresh 63g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "7cb70e1368d8d6a9ed6cdf2acd4b0145f897a44d",
+  "barcode": "8850006320501",
+  "name": "Colgate Great Regular Flavor 140g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "08b4b3ea81ec0fae4d90a5cf185676049b2f568c",
+  "barcode": "8850006320518",
+  "name": "Colgate Great Regular Flavor 74g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "95067e31902264a09fa2f968d651840d46513574",
+  "barcode": "8850006325216",
+  "name": "Colgate Regular 20g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "da6100e4f5ff57de6dcae431c9ec09669ba975aa",
+  "barcode": "8850006321539",
+  "name": "Colgate Triple Action 126g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "e60f4ec07503b7b23a5c710af8750f7d298a4548",
+  "barcode": "4800888181787",
+  "name": "Cream Silk Conditioner Damage Control 11ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "681ff61750af97360c4bebaeb0b06b59fcbe8f34",
+  "barcode": "4800888181084",
+  "name": "Cream Silk Conditioner Hairfall Defense 11ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "9fa904058871b748ef9e3b0ac03bcb9e1154ad20",
+  "barcode": "4800888139306",
+  "name": "Cream Silk Conditioner Standout Straight 12ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "41bdbe5a06c2291b405e8583c9cb1a99e7bd4a67",
+  "barcode": "4800888209566",
+  "name": "Cream Silk Conditioner Triple Keratin Ultimate Color Revive 10ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "5a8b141dbc992f3c3dfd954a893fa58dab03fc88",
+  "barcode": "4800888206084",
+  "name": "Cream Silk Conditioner Triple Keratin Ultimate Repair and Shine 10ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "6b94c7d9af1156754a7c21c1d278b20a429f0552",
+  "barcode": "4800888206121",
+  "name": "Cream Silk Conditioner Triple Keratin Ultimate Straight 10ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "b5532d8fd0635e75bddab33a23f09b49618d3aba",
+  "barcode": "4800888139276",
+  "name": "CreamSilk Damage Control 11ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "c7b3c2cc5668f20a149b80f6f908cacf16298827",
+  "barcode": "4800888180100",
+  "name": "CreamSilk Dry Rescue 11ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "4186ee19b6abd906f04771e33db0372cd439b18b",
+  "barcode": "4800888139283",
+  "name": "CreamSilk Hair Fall Defense 13ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "920ce8259f98dcfe9c8dfd645878c2de5a9ae986",
+  "barcode": "4800888240064",
+  "name": "CreamSilk Keratin Damage Repair 18ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "2e1c4193c4ad314ebce824082880e382ffd3d7b3",
+  "barcode": "4800888240040",
+  "name": "CreamSilk Keratin Rebond Straight 18ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "c6de86497d03b7f3432505ac2b339fd2a14e72b4",
+  "barcode": "745178972789",
+  "name": "Cuticle Remover",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "e579ef8e244c336bb43c3206c18c5c5390b4c6ff",
+  "barcode": "4800888206886",
+  "name": "Dove 1min. Serum Conditioner Nourishing oil care",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "9626e6b30badb969311e21c9b3131259d6321bcf",
+  "barcode": "8717644190494",
+  "name": "Dove Beauty Bar 90g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "26a11616958e2476741b9e360a460aa71025966a",
+  "barcode": "067238891183",
+  "name": "Dove Beauty Bar Pink 90g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "79c8bad0bd5cd62a8fd1b5304a413f83c1736fba",
+  "barcode": "4800888154422",
+  "name": "Dove Conditioner Intense Repair 10ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "0446b44e3a33f02915c98ed8a599ce83e5d5ce8e",
+  "barcode": "4800888154439",
+  "name": "Dove Conditioner Straight and Silky 10ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "1514aa1c2a70de7c1ccb28229e1b424b8d85bbc5",
+  "barcode": "4800888212900",
+  "name": "Dove Shampoo Intense Repair 12ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "662f56d2e88184e574f284d90a7d341ef6a436d9",
+  "barcode": "4800888154255",
+  "name": "Dove Shampoo Nourishing Oil Care 12ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "aaa2d374b864716b74536264f835ffdee65f207a",
+  "barcode": "4800888212917",
+  "name": "Dove Shampoo Straight and Silky 12ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "93fc52bea44cac2818df0ad92c1cbd7b15f1c26e",
+  "barcode": "4800888217523",
+  "name": "Dove with Amino 1min. Serum Conditioner Amino Restore",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "1b6e2bcbe0c8f50d9fe0ae6bd9cf2548d630b57b",
+  "barcode": "4800888206565",
+  "name": "Dove with Keratin 1min Serum Conditioner Keratin Repair",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "b3ea8a20a210a1fb5a43df4f7d79d39f42e5e326",
+  "barcode": "4800067126943",
+  "name": "Ethyl Alcohol 500ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "4fb33b91c95672c37592ea73e3f70c1b2be00198",
+  "barcode": "4806506150449",
+  "name": "Extra Premium Cotton Buds ",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "9615e56d23e0c10f7b240ab4d69868b26e282bb6",
+  "barcode": "4808888004853",
+  "name": "Gard Anti-Dandruff Shampoo with conditioner",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "28db3be95fa770526f9cfa1ccbe2731970214da7",
+  "barcode": "4902806015560",
+  "name": "Gatsby Harajuku Volume up Mat&Hard",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "37d39421df44a45a84853623160dca51f8f32dbe",
+  "barcode": "8992222053167",
+  "name": "Gatsby Mohawk firmed Ultimate&Shaggy",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "0d3f5929e65a7ef732240b619ed157f679a0b929",
+  "barcode": "8992222052467",
+  "name": "Gatsby Spiky Stand up power & Spikes",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "a47365918c1ca34fdbda41dd8a1055b3a7ffa7e0",
+  "barcode": "4800156003599",
+  "name": "Gel Green",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "59919178585b152f42108ab1f5c18060844f95e1",
+  "barcode": "4800156003605",
+  "name": "Gel Pink",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "a218be659e4460ab35654ffbef0dac061e09cf5a",
+  "barcode": "4800156003582",
+  "name": "Gel Yellow",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "5730cd86f7dce123c8227e202ca09c059e290513",
+  "barcode": "4800047820250",
+  "name": "GreenCross Alcohol 60ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "caa1c16322d75d3f1b69377cb24e045005b5aa04",
+  "barcode": "4800047820212",
+  "name": "GreenCross Alcohol 75ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "e549da8bc2a4d52261fb81c40c691ceb52f1bdf1",
+  "barcode": "4800047865299",
+  "name": "GreenCross Aqua Clean 85g box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "b4b13596f4334533c67f8016ada4c9832d07ebec",
+  "barcode": "4800047865411",
+  "name": "GreenCross Clear Radiance",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "714b9e389a1c126c2bdda0b60cc7fead27ff185b",
+  "barcode": "4800047863134",
+  "name": "GreenCross Cool Mountain ",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "7e4584fe1c19b5cad490cd75aeaf598db3cfbf6e",
+  "barcode": "4800047863141",
+  "name": "GreenCross Cool Mountain 85g box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "3bed44710aed7feceba9fc52919bb3f1e0574342",
+  "barcode": "4800047863158",
+  "name": "GreenCross Cool Mountain Protect+Deo Fresh with Cooling Method sachet 55g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "b382ad6c6e2fd35d5c631795de90b14996ebb787",
+  "barcode": "4800047863035",
+  "name": "GreenCross PureCare All-Day Protection sachet 55g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "5eae57f29f21c9ef392749867d232a8f2b08e942",
+  "barcode": "4806515160439",
+  "name": "Grips Hair Wax",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "244c889a5e9ad0ce2ddf84477c6c4d53e876a8b3",
+  "barcode": "4801288820153",
+  "name": "Happy Absorbent Cotton",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "ba788bf5d9e5ef8cb1ee49adf3eba1769b63b8bf",
+  "barcode": "4987176040480",
+  "name": "Head & Shoulder Anti-Dandruff Shampoo",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "15a47c3b1b3d7364afe725363a03575b51f08691",
+  "barcode": "4902430333597",
+  "name": "Head & Shoulder Shampoo Cool Menthol 12ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "8fbb39c8f9a39ce266ba56efd32edbd1e4c91823",
+  "barcode": "4902430698658",
+  "name": "Head & Shoulder Shampoo Smooth and Silky 12ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "7f88a20328e72c0dbf5b8382ee8c986ae3244ab0",
+  "barcode": "8935196509315",
+  "name": "Hisamitsu Salonpas",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "e6bb728dd5cc0301b0670369ea7177d2fbff2ba0",
+  "barcode": "4806507835154",
+  "name": "Juicy Cologne Sugar Frosting 50ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "815c58f35744ec63a40729fd151010afccf456e2",
+  "barcode": "4806507835192",
+  "name": "Juicy Cologne Up,Up and away 50ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "0489ee2337d225f63500ff636ca6c615102c6319",
+  "barcode": "4809012413046",
+  "name": "Katinko Ointment",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "433fa8e5d591a608df57fc4d1b4efbbfe863531b",
+  "barcode": "4806515161504",
+  "name": "Keratin Plus Brazillian Hair Treatment with Argan oil and jojoba oil",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "2d80077e2c7e8dd44f5b764d7c1f1841860d8f2b",
+  "barcode": "4806515161511",
+  "name": "Keratin plus Gold with Sunflower oil and Rosemary oil",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "87ac96fbcbe600ff76508c0c98bb18a88adc4781",
+  "barcode": "4806515161580",
+  "name": "Keratin plus Luxurious 20g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "d3757395ba31f7fa25142ed17bf3a92fc48a4650",
+  "barcode": "4806515161573",
+  "name": "Keratin Plus Shampoo HairFall Control Strong and Healthy",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "5fcc40a2fff83e6b0fb8c4182f18725fe67bf041",
+  "barcode": "4809013300239",
+  "name": "Kojic Acid Soap 135g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "83a8db8451cd1e7753171731a6dbafaebd0d2f21",
+  "barcode": "4809014128399",
+  "name": "Kojie san Skin lightening Soap 45g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "ba556b5ebccfdc7b2b455028a8775d2e430d413c",
+  "barcode": "4800888218841",
+  "name": "Lifebuoy antibacterial soap 75g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "be9df7a33eb18dd96c071760ac921637ec172fbc",
+  "barcode": "8850007373261",
+  "name": "Modess Long Wings 8pads",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "1042f7ed51668c0d4c86368bea0d1de6eb6eeee0",
+  "barcode": "8850007372561",
+  "name": "Modess Regular non-wing 8pads",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "83670c5524e0960e7d4e6e5b93a6165a334be15f",
+  "barcode": "4801010340737",
+  "name": "Modess Regular Wings",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "1b7e943e25ef3c67315322c76f908d9061eb7efe",
+  "barcode": "8850007780106",
+  "name": "Modess Ultra Thin All night/Extra Long Wings 10 pads",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "e3c4a44fdbf55c60e81f3efe8d5a76fdaf7c3369",
+  "barcode": "8850007373988",
+  "name": "Modess Ultra Thin Body Adapt Longs Wings",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "db383dc401c7bbd32d0773634bbfd43856d40315",
+  "barcode": "4800011736044",
+  "name": "Omega PAin Killer 120ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "b890ab72cca34b14ce89297baff52daced3f3ca7",
+  "barcode": "4800011736037",
+  "name": "Omega Pain Killer 60ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "0c2d80f8cd91ca6cdbfe0d3bc2946bf1041d392f",
+  "barcode": "4808888004594",
+  "name": "Palmolive Anti-Dandruff+Scalp Shampoo and Conditioner",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "be46923b10e46770107783b4da0add3d2ca5d7ce",
+  "barcode": "8850006493014",
+  "name": "Palmolive Intensive Moisture 15ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "1bbdfc20866d4aff3fd34595beb50c30cccb9628",
+  "barcode": "8850006934012",
+  "name": "Palmolive Micellar Shampoo",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "ea879514ca68e3404b78c0d215c5d048f5c10078",
+  "barcode": "8850006943953",
+  "name": "Palmolive Moisture Smooth with 100% natural aloe vera+olive 55g sachet",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "ad92d53af787315d7f9283e0480de8d39a98682a",
+  "barcode": "8850006480786",
+  "name": "Palmolive Naturals Damage Repair10 Shampoo&Conditioner",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "7782d00c79c84b015a4c86b1eec15fedd1f33725",
+  "barcode": "4808888004167",
+  "name": "Palmolive Naturals Intensive Moisture Shampoo&Conditioner",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "0d2afaac2ed9669fd3059915af6d492e3a931ec2",
+  "barcode": "9556031063312",
+  "name": "Palmolive Naturals Moisture Smooth with 100% natural aloe vera+olive 115g box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "e26db9555d0a3dffc96b699aeb512d0c742c10a2",
+  "barcode": "9556031076596",
+  "name": "Palmolive Naturals Nourishing Radiance with 100% natural papaya extract 115g box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "d0baff432b22563664ba065f020fc95271a870be",
+  "barcode": "9556031063305",
+  "name": "Palmolive Naturals Rosy Bloom 115g Box ",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "7fab2e7d64fe29a3dd813f320ddf31065a2b5b59",
+  "barcode": "4808888004181",
+  "name": "Palmolive Naturals Silky Straight Shampoo&Conditioner",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "18c2ca84d967b6dcf116ce88d7c6a35e2ee51e64",
+  "barcode": "8850006480762",
+  "name": "Palmolive Naturals Vibrant Color Shampoo&Conditioner",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "712fa733453d140581d5da2867628ab380f5ba55",
+  "barcode": "8850006943939",
+  "name": "Palmolive Rosy Bloom 55g sachet",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "bb0df219f77b3a24864d656885afebb4db304448",
+  "barcode": "8850006493038",
+  "name": "Palmolive Shampoo and Conditioner Aloevera 15ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "079fcf2eb8b89e45f072120d3ac9ecf3aa0fcf89",
+  "barcode": "8850006493045",
+  "name": "Palmolive Shampoo and Conditioner Silky Straight 15ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "cade610727d8327457c99769a530395a771fbd8f",
+  "barcode": "4902430634014",
+  "name": "Pantene Biotine Strength 13ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "cbbaa6d8278dc4837410750dde4540abaf44cb92",
+  "barcode": "4902430634007",
+  "name": "Pantene Collagen Damage Repair 13ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "a6dd871ea69ac6f5e48a990bff9f1d5c04c06dc6",
+  "barcode": "4902430698085",
+  "name": "Pantene Shampoo HairFall Control",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "9546703b0252d195acdddf8157f40efe9d25a681",
+  "barcode": "4902430698146",
+  "name": "Pantene Shampoo Total Damage Care",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "6f83a00d257211174398acf39e6a369241ab7ba9",
+  "barcode": "4800135007785",
+  "name": "PH Care Feminine wash Floral clean sachet",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "9aa3ad83a78b977f919f3f9f0967ed6a5411f60b",
+  "barcode": "4800888143891",
+  "name": "Pond's Bright Miracle Niasorcinol Facial Foam",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "3a67693de7b8373c3e3ef51e5c6fe64c8fadba9b",
+  "barcode": "4800888183040",
+  "name": "Pond's Bright Miracle Thymo-bha Niasorcinol Facial Foam",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "dd8f14c6164a26b9e388c95ce980c1c26e1cde1d",
+  "barcode": "4800888150202",
+  "name": "Pond's Bright Serum day Cream ",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "f840dd7a5e8e37b43f6eb3a3ddd12b4132e297b8",
+  "barcode": "4800888152725",
+  "name": "Pond's Bright Serum day Cream Detox",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "996cd02477d5a13b8ffc45663c20a943664665d6",
+  "barcode": "48037921",
+  "name": "Povidone Iodine 15ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "bc7d1c0a8b5525fd23f193e4d923bf65aa87ddfe",
+  "barcode": "4800888160027",
+  "name": "Rexona Men Ice Cool anti-stain Deo-lotion",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "1b6b65a6cf4f6a982445c3a23ac1c36ebbd5c03a",
+  "barcode": "4800888151117",
+  "name": "Rexona Men Quantum Dry Deo-Lotion",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "7816b37b3d71f7876f7cab10d26fb90bedf7e764",
+  "barcode": "4800888158888",
+  "name": "Rexona powder dry brightening Deo-lotion",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "bea950ba92dbf636fde1064dc306e39e7b000f8d",
+  "barcode": "4800067453513",
+  "name": "Rhea Hydrogen Peroxide Agua Oxigenada",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "19cd143b7fb942a4e4cff48e3aebee8b972cb2fb",
+  "barcode": "4902430951371",
+  "name": "Safeguard  Fresh Green 60g sachet",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "95b95a531baba7822660a9be46f82c28f4094aea",
+  "barcode": "4902430935999",
+  "name": "Safeguard Classic Beige 130g box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "73d734bdd1dc4b20871bde7e6420ef9797d88ddf",
+  "barcode": "4902430495042",
+  "name": "Safeguard Classic Beige 85g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "d892f45a1eed9157ad5d202769eb046de7767b58",
+  "barcode": "4902430902571",
+  "name": "Safeguard Extra Strong Cooling Arctic Fresh 160g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "b6f0a83d40556876d7c3effaa2b8d5f3085017ad",
+  "barcode": "4902430327428",
+  "name": "Safeguard Extra strong cooling Arctic Fresh sachet 55g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "11f65ba2b04352ff2f86d35455bfbff0acd3daa5",
+  "barcode": "4902430495141",
+  "name": "Safeguard Floral Pink with Aloe 85g box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "2ee4b44cdde24a69f344747b6ca5a646e87f2b21",
+  "barcode": "4902430951357",
+  "name": "Safeguard Floral Pink with Aloe Extracts 55g sachet",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "7cc6bcd21ed7d4e97e1e5ecf8affddf682a39e77",
+  "barcode": "4902430935593",
+  "name": "Safeguard Fresh Green 125g box ",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "b00e47e42302b918e9c1f84737cc161dcafce5ab",
+  "barcode": "4902430381765",
+  "name": "Safeguard Ivory White Care 125g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "99a98c9bc00911b9f5db365a3c9e392257b0a497",
+  "barcode": "4902430803694",
+  "name": "Safeguard Lemon Fresh +Vit. C 60g sachet",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "9751a42658de92b5f40e7b41bde3131364863e00",
+  "barcode": "4902430222891",
+  "name": "Safeguard Pure White 175g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "3b313bb26bf5c3cc73509a3fbf4ae2b75d800a58",
+  "barcode": "4902430495073",
+  "name": "Safeguard Pure White 85g box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "24e3c3c2cce0bddc7cdf0d243a8cdfb8f551cb3d",
+  "barcode": "4902430945554",
+  "name": "Safeguard Pure White Sachet 60g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "9dff922d92eb0923cc59f6a7a9abf6975f3b13db",
+  "barcode": "4902430934800",
+  "name": "Safeguard Pure White soap 125g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "000391f34552fe297a148e3e8fdb00eaba370cb4",
+  "barcode": "4801234135010",
+  "name": "Sc Johnson Off Family Care Insect Repellant Lotion",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "bf7201dd2173bc5ae6b708ba694ce42b9d9ffb7d",
+  "barcode": "48038379",
+  "name": "Sc Johnson Off Kids Insect Repellant Lotion",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "783325e5b694ea3e4b0a1d2222cd1c0721b3fa3c",
+  "barcode": "48031813",
+  "name": "Sc Johnson Off Overtime Insect Repellant Lotion",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "d2f366ec6513253166e46a823311756adb398ab3",
+  "barcode": "8998899995946",
+  "name": "Sc Johnson Off Sakura-no-hana Insect Repellant Lotion",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "9d08faea411ddef451068dfc34d43c6e62e4a0a3",
+  "barcode": "4806507831521",
+  "name": "Silka Whitening Herbal Soap Green Papaya box 90g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "0475b05eba5fa0af633d504445399ba20d738837",
+  "barcode": "4806507832214",
+  "name": "Silka Whitening Herbal Soap Green Papaya sachet 65g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "bcecec9173d2ed7f289c71d45f117960c9a14594",
+  "barcode": "4806507832481",
+  "name": "Silka Whitening Herbal Soap Papata sachet 65g",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "e345af97e8818d459cc21a030464fccf7643a68b",
+  "barcode": "4806507831170",
+  "name": "Silka Whitening Herbal soap Papaya 90g Box",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "118c9b0fae1651e3fff75707f42ecfc8788a5fc2",
+  "barcode": "4806506318894",
+  "name": "Sisters Day Maxi Regular Flow 12 pads no wings Green",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "91392c2d5f26354ef1de982bd0523cf5f285a4bb",
+  "barcode": "4806506318818",
+  "name": "Sisters Day Maxi Regular Flow 12pads with wings Pink",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "29ebd2041e0cc6af44c3763b2a5a51f605855182",
+  "barcode": "4806506318863",
+  "name": "Sisters Night Plus Heavy Flow Dry Comfort 8+1pad with wings ",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "65a2f987cff68dcad1cbc3c77acb33d746bbafb8",
+  "barcode": "4800011178745",
+  "name": "Sulfur DR. S. Wong's 100g Box ",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "5368bd2e05613144854e9d6d3325d1ea5bdf1d5e",
+  "barcode": "4800888282965",
+  "name": "Sunsilk Co-Creations Shampoo Anti-Dandruff Healthy Strong 13.5ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "b503dae2099b939e06bec94d9a14c5e7e8dd1b70",
+  "barcode": "4800888207234",
+  "name": "Sunsilk Co-Creations Shampoo Smooth&Manageable 15ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "14f46f4c501ac0519f774e6f345adeeedc42d206",
+  "barcode": "4800888169709",
+  "name": "Sunsilk Co-creations Shampoo Strong&Long 15ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "831f9d174bd7743fa3fcee82d8f07b9fe4bb51ed",
+  "barcode": "4800888169693",
+  "name": "Sunsilk Shampoo Damage Reconstruction 13ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "099494b56d96700200257697c622e7bb70d5940a",
+  "barcode": "4800888191939",
+  "name": "Sunsilk Shampoo Expert Perfect Straight 13ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "584736a9fa4a54bd8a51aebaf418e6121c0ea5c9",
+  "barcode": "4800888169716",
+  "name": "Sunsilk Shampoo Smooth and Managable 15ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "6ca1c2f26cfe578261e25eb6c003bf40d4a4e016",
+  "barcode": "4801288831081",
+  "name": "Those Days 8 Non-Wings pads Pink",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "4eb21bae377ea2edea59889bcd178fd199527f44",
+  "barcode": "4801288850082",
+  "name": "Those Days 8 Wings wrapped Pads Red",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "a67ee6c82476e122b358e64cd254c6cc731c6fa5",
+  "barcode": "4801288870080",
+  "name": "Those Days All Night Violet 8pads",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "61aae516a16f61576c97fabbbf86055cfa18bd97",
+  "barcode": "4801288851089",
+  "name": "Those days Wings Budget Pack Pink 8pads",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "ad77ad44c6ce8af63313f3f281b2d08357d28ef5",
+  "barcode": "4987176600776",
+  "name": "Vicks Big ",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "38b9f1a9812d1cea5349a57cca50654d9a84ad6e",
+  "barcode": "4800888208163",
+  "name": "Vita Keratin w/ Argan Oil 20ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "ed3733ed7a3fe8a70ec9d8f304f94e88d13fd22f",
+  "barcode": "4800888211194",
+  "name": "Vita Keratin w/ Brazil Nut Oil 20ml",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "509d4ce930dcf2af3af47433d92bd921a9f572fa",
+  "barcode": "4800888230485",
+  "name": "VitaKeratin Color Shine",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "46415a954a02f6961db922965d78bda5bef0814a",
+  "barcode": "4800888230461",
+  "name": "VitaKeratin Deep Repair",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "f531b347dcb74d9b838e5549ac2e390b6a7e997c",
+  "barcode": "4902430293402",
+  "name": "Whisper Breathable cottony soft Regular Wing 8pads",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "08f66c5d0e351c33106ed353b4be1dc84cb7b83a",
+  "barcode": "4902430026420",
+  "name": "Whisper Clean and Dry Regular non-wing 8pads",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "cd7f1eda5b92d1bd163a64ed9b1c1261ad2f3427",
+  "barcode": "4902430597951",
+  "name": "Whisper light and airy topsheet 16 long wing pad ",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "aeaddbb1b31e45940c4e7e4e063455a58b8ab155",
+  "barcode": "4902430026406",
+  "name": "Whisper Super Clean and dry Thick Regular Non-wing 20 pads",
+  "category": "Health & Beauty"
+ },
+ {
+  "id": "b9aa0de273238e62ef8d4bea21f060b9f87b4c25",
+  "barcode": "4800552073028",
+  "name": "Bond Paper ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "64f8aa133167370c2933fad2c4f6256f95723f11",
+  "barcode": "4032900155975",
+  "name": "Camel Blue",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "b0dbd02cdc58cfed92b26b27dada990ef8669e08",
+  "barcode": "40329086",
+  "name": "Camel Lights",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "dc79b27ce37126a02763734f8ce57d80d859cd7d",
+  "barcode": "40329055",
+  "name": "Camel Red",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "74a983109cb525a7fd98f11412224ba83f2c7218",
+  "barcode": "48044226",
+  "name": "Chesterfield Menthol",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "4af1483a9e0b08818e160603b9130e803ea08089",
+  "barcode": "48044165",
+  "name": "Chesterfield Red",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "c659b9ae268ea2c27d9f45a95bec72ad4d1bc1ed",
+  "barcode": "6944376801684",
+  "name": "Crown Bond Super Glue",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "63b65dee69c6a1a7d01ca649a0a0974fd0da11b1",
+  "barcode": "745178970150",
+  "name": "Diamond Double-Sided Tape ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "64f53a3167041748bcba4e3d1683d1c0c356ee98",
+  "barcode": "745178970112",
+  "name": "Diamond Masking Tape ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "1378f3750a9f61502a70d5b52b03bbd91d50597e",
+  "barcode": "4800092333057",
+  "name": "Dragon Sid Premium Squash Seeds 20g",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "b30b7ad83431e21393b5d01f2c2d851479660842",
+  "barcode": "6925473880031",
+  "name": "Enice Ballpen Blue",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "0f8af1b837a34b4084ab27cbbf8012c19c26a6c0",
+  "barcode": "34800042112177",
+  "name": "Eveready AA black ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "05358a8541cca5c223398bec43021f62d6e33ee0",
+  "barcode": "34800042109108",
+  "name": "Eveready AA Blue",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "607bbb6d0012220c8835ea0871286b5b3f3f1251",
+  "barcode": "8888021800098",
+  "name": "Eveready AAA black ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "234780f2f510d510cda2e6f9bf7200ae609460c2",
+  "barcode": "6223001580539",
+  "name": "Eveready AAA Blue ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "d6cc7001f6658cb7411fff976befa4dd3f57cb5e",
+  "barcode": "6936328010046",
+  "name": "Excel Paper Fastener",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "b804ff9498481bd845e948b046d8c34f03677fe4",
+  "barcode": "8935001887607",
+  "name": "Flexstick Smooth Ink pen Black",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "165f0b9b75de117a516dbfca70d6221faf3fa40c",
+  "barcode": "48043441",
+  "name": "Fortune Lights",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "b4b845e54ef265bf75fe790bd547ba110e4c8b17",
+  "barcode": "48043717",
+  "name": "Fortune Puti",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "18742f46d70daaf86561f2f4d94a432cb49d15e1",
+  "barcode": "6846164631346",
+  "name": "Fresh Highlighting",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "604308298b1d64fda4d4b9d0b77eb57b70c81793",
+  "barcode": "2742596901078",
+  "name": "HBW 211 Marker Permanent Ink ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "f65c12840d1dade5aaa0574c05985999252dc421",
+  "barcode": "6926341888296",
+  "name": "HBW Glue Stick",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "4cf61a52a8e7cb61b8beb62f6bd9aafe50e0cd4e",
+  "barcode": "6926341828131",
+  "name": "HBW staples No. 35-5M",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "6844bb37947583ec9c34b5458962e88c968f30b9",
+  "barcode": "6926341828070",
+  "name": "HBW Staples No.10 ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "407f9f04122caa6da7c86c1ccd8135bea494f78c",
+  "barcode": "4710609874631",
+  "name": "HBW White Board marker Refillable",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "d86f532eeb0eefed82eae29813a8a043967ca387",
+  "barcode": "6926341889149",
+  "name": "HBW White Glue",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "55747492e097b651c34cd414197a581988c4d118",
+  "barcode": "6928394906965",
+  "name": "King Crown AAA",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "4be9fbf088aca407f8fd85a863cf425fe439277e",
+  "barcode": "6928394900659",
+  "name": "Kingever AA",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "2dc4a09c0ba104c2db860ff5f47a50032627592f",
+  "barcode": "48044394",
+  "name": "Marlboro Blue Crafted",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "2777fffaad65765929a99d4d9c3b7fa17e2252db",
+  "barcode": "48044301",
+  "name": "Marlboro Lights ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "a674e48317830f7fb99ccc676d1b7c7b3ed67b46",
+  "barcode": "48044295",
+  "name": "Marlboro Red",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "762bac8317d9334ebebd8bd13eddebf648fbd8c6",
+  "barcode": "48044318",
+  "name": "Marlboro Red Crafted ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "66ce49b55a772de6382d2cdc6e6b8c28dfd132ff",
+  "barcode": "4032900145211",
+  "name": "Mighty Blue",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "44497bf4024d48ecb3c98e8b74c4dc226cf86f78",
+  "barcode": "48041812",
+  "name": "Mighty Green",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "f7f9352d14cf8beac4ddada552133a9b0a077c57",
+  "barcode": "5013922133195",
+  "name": "Modellimg Clay Random Color",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "ce2cfd27ac31cdb8aeb5a20a184358bbf2ff4eff",
+  "barcode": "A4897001196414967A",
+  "name": "Mongol no.2 Pencil ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "2cd0304714cc6fbe8f872d57b98f969a9ef7d8f4",
+  "barcode": "4820040108407",
+  "name": "MRP Bond super Glue",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "8ef94e8e8888c61e20502dfc8417dedfb2f6f80c",
+  "barcode": "MGK0403 081419",
+  "name": "Multi-colored Clay Random Color",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "bf39e20b097e1e8192a8648ef41ba8ac4217b97c",
+  "barcode": "4806501320434",
+  "name": "Panda ballpen Black",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "d799b5f565fadf3fc143f262784fa38b9c78f2b4",
+  "barcode": "4806501320410",
+  "name": "Panda Ballpen Blue",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "ee1aa78206a22ff19f1e90bbdf7b9ccbd9e408ca",
+  "barcode": "4806501320441",
+  "name": "Panda ballpen Red",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "5277c003a150f50fe21f944a442b38d95774747a",
+  "barcode": "6944050200550",
+  "name": "Shoes Glue",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "9898bc466642bf0c9330e1aed9b2febe1a7d9c8c",
+  "barcode": "4806011610018",
+  "name": "Tape small",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "dee512a75080295a539bec583fd767bcf683dc9c",
+  "barcode": "4806532760018",
+  "name": "Tiger tape",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "b3f90bd90cbca3009b074f4c0d0c4cce5b36f54e",
+  "barcode": "88402048",
+  "name": "Winston Blue",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "cddde2265ad9d7001d9daed5bd7c53bc5501183c",
+  "barcode": "48040594",
+  "name": "Winston Red ",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "5173fc4e9eb41790f5e00e704480bc1e9ed362de",
+  "barcode": "48040884",
+  "name": "Winston Red Flip-top",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "8d77a83ec57ff49ab9434726663b6ba52d234c9d",
+  "barcode": "48039871",
+  "name": "Winston White",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "f8b7e3e926fcc140939f07347ac5d637ed2902fa",
+  "barcode": "4809011243415",
+  "name": "Zebra Contact Cement 45ml",
+  "category": "Miscellaneous"
+ },
+ {
+  "id": "68a2b3213f96915cb0296b4cb23592e319623b1e",
+  "barcode": "4801234113711",
+  "name": "Baygon Chalk Roach and Ant Killer",
+  "category": "Non-Food Items"
+ },
+ {
+  "id": "b69131e639866fd7eb18a35ed62dd914365959e0",
+  "barcode": "4801234134419",
+  "name": "Baygon Mosquito Coil Green",
+  "category": "Non-Food Items"
+ },
+ {
+  "id": "9ebcc816b713abfe32f9b61a2dfc5ac33637bc76",
+  "barcode": "4801234134495",
+  "name": "Baygon mosquito Coil Violet",
+  "category": "Non-Food Items"
+ },
+ {
+  "id": "b9a936f009fb3d9216489f5cda275fcc1ba5e9c1",
+  "barcode": "4806507669117",
+  "name": "Calypso Pack Microwave safe Containers 500ml Rectangle",
+  "category": "Non-Food Items"
+ },
+ {
+  "id": "2dd8a51668e2ff84495052a2bbf8a468948232cb",
+  "barcode": "4800112010210",
+  "name": "Posporo",
+  "category": "Non-Food Items"
+ },
+ {
+  "id": "9be09ecd6eb9e57e356c7a14bbe15002328f4887",
+  "barcode": "4809014547473",
+  "name": "Sunway Microwavable Rectangle 500ml",
+  "category": "Non-Food Items"
+ },
+ {
+  "id": "cfdb93123fcf50d753b393a4d81dd1188edfead1",
+  "barcode": "4809014547503",
+  "name": "Sunway Microwavable round 250ml",
+  "category": "Non-Food Items"
+ },
+ {
+  "id": "75eb9bb4d4289e1a873f3b2ce1cd91cf0b6d8279",
+  "barcode": "4809014547510",
+  "name": "Sunway Microwavable round 450ml",
+  "category": "Non-Food Items"
+ },
+ {
+  "id": "dad6b79fc3c4f5d69aeed5616189f211d8c2573a",
+  "barcode": "4809012471015",
+  "name": "White Horse Plastic bags size: 11/2x10",
+  "category": "Non-Food Items"
+ },
+ {
+  "id": "94cf5efb2a20e7d3ac5f6206563801dc89f90a85",
+  "barcode": "4806502168622",
+  "name": "Femme Bathroom tissue decor",
+  "category": "Paper Products"
+ },
+ {
+  "id": "11ffbc0c711fa938aa08dfedb527680a979b48fb",
+  "barcode": "4800024580399",
+  "name": "Del Monte Merienda Pack 500g Del Monte Sweet style Spag. sauce + 400g Del Monte Spag.",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "3653e4774ae745a45426851b5fc5752e5b0bb54c",
+  "barcode": "4800024556110",
+  "name": "Del Monte Salad Macaroni Pasta italiana 400g ",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "194569e78fea3a01587751d9c951ed0dad79c7b5",
+  "barcode": "4800024575739",
+  "name": "Del Monte Spaghetti Party Pack 900g Del Monte Filipino Style sauce + 700g Del Monte Spag.",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "55c7832ea4398b1b39265757a87c99c97190707d",
+  "barcode": "4800024556103",
+  "name": "Del Monte Spaghetti Pasta Italiana 400g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "ba1a1af654f3f3bd963f584e626fe16a9f948bfd",
+  "barcode": "4800024577740",
+  "name": "Del Monte Spaghetti Pasta Italiana 900g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "de5f42dab7f29952c5340afb41fba16b5beddf0b",
+  "barcode": "4800110060729",
+  "name": "Fiesta Firm Spaghetti Family Size 400g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "89af08956b3a3e1ed90a0308f8932cdc197cdf32",
+  "barcode": "4800110033402",
+  "name": "Fiesta Firm Spaghetti Party Size 800g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "d2fb9f35090d6b935ee45e91ad3d94a30c9a881c",
+  "barcode": "4800110060620",
+  "name": "Fiesta Macaroni Elbow 200g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "442c5dd75d1e94902e205713726b3b53255994c9",
+  "barcode": "4807770271168",
+  "name": "Lucky Me Go Cup Batchoy 40g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "921a1ddb1d4076879eb2e1e90877909d64188463",
+  "barcode": "4807770271175",
+  "name": "Lucky me Go Cup Bulalo 40g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "f053ae94e20d44e3eec81a4f75232c50dbd9aec2",
+  "barcode": "4807770270017",
+  "name": "Lucky Me! Beef na Beef Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "8f0cd0c4700ddf4f3da6fb7e2045d0ad73298618",
+  "barcode": "4807770272820",
+  "name": "Lucky Me! Bulalo Beef Bone Marrow Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "4120a8adc736d4ec32bf110ccc4e1621d85873f7",
+  "barcode": "4807770270024",
+  "name": "Lucky Me! Chicken na Chicken Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "2dad5c060e2a743970df39b189320f4536a2e317",
+  "barcode": "4807770273612",
+  "name": "Lucky Me! Go Cup Spicy Bulalo 40g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "e678d082aeba94b59db3d9079dbbf48f3ce1ff56",
+  "barcode": "4807770272646",
+  "name": "Lucky Me! Jjampong Korean spicy Seafood Flavor 70g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "d8e8306e69917055da10513baff72bf5bcdffede",
+  "barcode": "4807770272653",
+  "name": "Lucky Me! Jjampong Korean Spicy Seafood Flavor Cup Noodles 40g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "3f745bf19055e6898660d5fe97032c987489be46",
+  "barcode": "4807770273698",
+  "name": "Lucky Me! Pancit Canton Chilimansi Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "659086607dc987f77d36e1cb2bc86a046b424d7c",
+  "barcode": "4807770274480",
+  "name": "Lucky Me! Pancit Canton Chilimansi Flavor Kasalo Pack",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "3e3107154f8721f14441d56b0641a631660728fc",
+  "barcode": "4807770274305",
+  "name": "Lucky Me! Pancit Canton Extra Hot Chili Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "138e1dc8226b4b924401a8c5142869e393faa0f3",
+  "barcode": "4807770274268",
+  "name": "Lucky Me! Pancit Canton Extra Hot Chili Flavor Kasalo Pack",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "387e95c2340254e8e9699303adaa925d34d6541e",
+  "barcode": "4807770273674",
+  "name": "Lucky Me! Pancit Canton Kalamansi Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "29df9a3861d6338d6e09744d046da0ebf9b54cd0",
+  "barcode": "4807770274275",
+  "name": "Lucky Me! Pancit Canton Kalamansi Flavor Kasalo Pack",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "b8ee814a2c53baa3e58bfe39d9057536351e17f5",
+  "barcode": "4807770273704",
+  "name": "Lucky Me! Pancit Canton Original Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "a62ab28eb3a1e8faeb59074840b4c4ff7ded4ab5",
+  "barcode": "4807770273711",
+  "name": "Lucky Me! Pancit Canton Sweet & Spicy Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "c5642d242da5700471adaf6abcd2937c41a41e20",
+  "barcode": "4807770274473",
+  "name": "Lucky Me! Pancit Canton Sweet & Spicy Flavor Kasalo Pack",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "9458cdb1ee53ece0c19e300039169d73d98b9f66",
+  "barcode": "4807770274435",
+  "name": "Lucky Me! Seafood Shrimp Tonkotsu Shrimp in Pork Bone Broth Flavor Cup Noodles 45g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "d0fbccbeedbf72355026a242baf3d4f6138811cd",
+  "barcode": "4807770274497",
+  "name": "Lucky Me! Special Beef na Beef Flavor Kasalo Pack",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "e428a7b980c2529f2032339b14adc47193865056",
+  "barcode": "4807770274503",
+  "name": "Lucky Me! Special Chicken na Chicken Flavor kasalo Pack",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "eebd2ba5cff0fd2fd5db3dcc7fdd3b3cd745c7f5",
+  "barcode": "4807770272097",
+  "name": "Lucky Me! Spicy Labuyo Beef",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "adbafbfe30efab70dfdb0889bfd31b056529ad7b",
+  "barcode": "4807770273650",
+  "name": "Lucky Me! Spicy Labuyo Chicken",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "3e08ae357b17bf0c4a86dac24a51ce7602eec0f7",
+  "barcode": "4800016552076",
+  "name": "Nissin Cup Noodles Batchoy Flavor 60g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "2dc8ca885e2c125bdb9092eda4b2e119eb4a1c74",
+  "barcode": "4800016552250",
+  "name": "Nissin Cup Noodles Bulalo 60g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "3e056894bf86c1bddd0fb26da67498059ef3ada2",
+  "barcode": "4800016552045",
+  "name": "Nissin Cup Noodles Chicken 60g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "2549b5d2adb2dc7fcb9284297a76af56113e763f",
+  "barcode": "4800016552113",
+  "name": "Nissin Cup Noodles Seafood 40g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "6b46013edd11f542cc69614816e3258a0877f2d0",
+  "barcode": "4800016552038",
+  "name": "Nissin Cup Noodles Seafood 60g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "df15359d65b92bf54310dc552a625855179f5110",
+  "barcode": "4800016557217",
+  "name": "Nissin Cup Noodles Sotanghon 40g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "f70f3dc9262f3e69e78a178ca2ef88508b4b04d0",
+  "barcode": "4800016551857",
+  "name": "Nissin Cup Noodles Spicy Seafood 40g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "2449f948b87aa3c7ced34fc9dd9d7c47bc2dca34",
+  "barcode": "4800016551840",
+  "name": "Nissin Cup Noodles Spicy Seafood Flavor 60g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "de81d2048d6ccd22a9a73cd3823009ccc52b1dd9",
+  "barcode": "4800016560392",
+  "name": "Nissin Pasta Express Creamy Carbonara",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "5914468b6c8589c68c57cfae990d770e96341110",
+  "barcode": "4800016551581",
+  "name": "Nissin Ramen Beef Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "fe340c68de97ab9fb4d7871062479ad562ff189d",
+  "barcode": "4800016551574",
+  "name": "Nissin Ramen Chicken Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "6f93ee6f9da539df20a5ab520fc3ad4e4f95a20a",
+  "barcode": "4800016561429",
+  "name": "Nissin Ramen Creamy Seafoo Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "c32353c5b53604b11f71b6cd5eea048a6d0b6d45",
+  "barcode": "4800016551598",
+  "name": "Nissin Ramen Seafood Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "e1163d86a2a97e38a3d2e5f647c2e360dda739c2",
+  "barcode": "4800016561269",
+  "name": "Nissin Ramen Spicy Hot Beef",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "100d7569cf150741632c665fe87bf5748c96dc52",
+  "barcode": "4800016560910",
+  "name": "NIssin Ramen Spicy seafood Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "51249a3ac823c67124a747407fcfe4b5a17bfd3d",
+  "barcode": "4800016551611",
+  "name": "Nissin Yakisoba Savory Beef Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "e097e5b3fde71dccf50d7866894b20100b3fb70e",
+  "barcode": "4800016551604",
+  "name": "Nissin Yakisoba Spicy Chicken",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "e03e5d03b6d7b839ce504c44e1bc140139d46654",
+  "barcode": "4800016556517",
+  "name": "Payless Pancit Canton Xtra Big Chilimansi Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "63916b3c47e2e06b782f99fc19839cd9319b18d6",
+  "barcode": "4800016555985",
+  "name": "Payless Pancit Canton Xtra Big Kalamansi Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "6a5b76ff8d5763c7eec26b157de7570863b8ed3f",
+  "barcode": "4800016561436",
+  "name": "Payless Pancit Canton Xtra Big Sweet&spicy Flavor",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "daf97bad22bd4923839aa17a63a8bbca3b2ec9e2",
+  "barcode": "4800017910301",
+  "name": "RAM Salad Macaroni 200g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "a3942641d0169232e67e01500780a82a9b80188b",
+  "barcode": "4800110068893",
+  "name": "Royal Premium spaghetti 400g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "cd48bee143df0b34e276973194ba22a5c0f64602",
+  "barcode": "4800110068886",
+  "name": "Royal Premium Spaghetti Party Size 900g",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "3e635afbfedd4ddcb2ec8d11a1a3f94cf414811a",
+  "barcode": "4800528456282",
+  "name": "Special Hobe Bihon",
+  "category": "Pasta/Rice"
+ },
+ {
+  "id": "77eb46f179ed845147be450baec5013dae045e36",
+  "barcode": "4809011681095",
+  "name": "Boy Bawang Cornick Adobo Flavor 90g",
+  "category": "Snacks"
+ },
+ {
+  "id": "7d9f39058af725855dead2dad549f6849c7d3835",
+  "barcode": "4809011681392",
+  "name": "Boy Bawang Cornick Chili Cheese Flavor 90g",
+  "category": "Snacks"
+ },
+ {
+  "id": "96009f65cde1c895a54f9e530ccf48d362bcc3be",
+  "barcode": "4809011681378",
+  "name": "Boy Bawang Cornick Garlic Flavor 90g",
+  "category": "Snacks"
+ },
+ {
+  "id": "0dd39bb5b938dd20ef059b5e9c16c7d63d0707ad",
+  "barcode": "4809011681194",
+  "name": "Boy Bawang Cornick Hot Garlic Flavor 90g",
+  "category": "Snacks"
+ },
+ {
+  "id": "2068f7706304fc3387b098bb584c92b956b2f395",
+  "barcode": "8901233028637",
+  "name": "Cadbury Shots 18g",
+  "category": "Snacks"
+ },
+ {
+  "id": "e13f8b80e9908ac22cc4a7188e230453fd7e0296",
+  "barcode": "4800016680267",
+  "name": "Calbee Honey Butter 60g",
+  "category": "Snacks"
+ },
+ {
+  "id": "41835ea33afc842b1ae51342111ce64d6c47f3ee",
+  "barcode": "4800016680540",
+  "name": "Calbee Honey Butter Potato Chips 22g",
+  "category": "Snacks"
+ },
+ {
+  "id": "764c8208f7cd65065b7c41d92d3b9c03a7b536ea",
+  "barcode": "4806505854188",
+  "name": "Chick Boy Pop-Nik Sweet Corn Flavor 25g",
+  "category": "Snacks"
+ },
+ {
+  "id": "3ba1d0ed43c59a874681979ce0a7d3017495a833",
+  "barcode": "4806505854225",
+  "name": "Chickboy Pop-Nik Cheese Flavor 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "bc5484ebd991b1c5cc7e0d547277cc531a230044",
+  "barcode": "4806505854164",
+  "name": "Chickboy Pop-Nik Cheese Flavor 25g",
+  "category": "Snacks"
+ },
+ {
+  "id": "0b39a99eb9a0328521c22b8ecbc572c28916f186",
+  "barcode": "4806505854232",
+  "name": "Chickboy Pop-Nik Sweet Corn Flavor 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "d8cceddc46b4b9d4879cc9c4039b01e0b9cd258b",
+  "barcode": "4800040352314",
+  "name": "Choco Mallows",
+  "category": "Snacks"
+ },
+ {
+  "id": "ec57af7cad1b2f7db1841cc3ffbf3bc2804a65ce",
+  "barcode": "4800092556586",
+  "name": "Criss Cross Crisscut Fries Snax Creamy Cheese Flavor 64g",
+  "category": "Snacks"
+ },
+ {
+  "id": "43d793bd34daa60136e178e7b2f920806faa7ff4",
+  "barcode": "4806517040043",
+  "name": "Delfi Knick Knack's Milk 50g",
+  "category": "Snacks"
+ },
+ {
+  "id": "4bc9c64190729eca0e52d409372bf52da682763f",
+  "barcode": "4806517040067",
+  "name": "Delfi Knick Knack's Strawberry 50g",
+  "category": "Snacks"
+ },
+ {
+  "id": "228f53c6041bb29a825ff812d2d0d2c57d229543",
+  "barcode": "4800092330131",
+  "name": "Ding Dong Mixed Nut 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "869b22a797917234dff68524dfdf41430a09f105",
+  "barcode": "4800092331909",
+  "name": "DingDong Hot&Spicy Flavor 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "aaa14b3d154a8f9ed89b841d6486ee4db7771b60",
+  "barcode": "4800092332852",
+  "name": "DingDong Real Garlic Flavor 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "44b785c431aa734c9705577e9142d097309558e9",
+  "barcode": "4800092332630",
+  "name": "DingDong Sweet&Spicy Flavor 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "a043be668ac1a68244b9f4c7eb567c12c4e65987",
+  "barcode": "4800092771187",
+  "name": "Funky French Fry snax Cheese Flavor 23g",
+  "category": "Snacks"
+ },
+ {
+  "id": "ed18ee56c7719f4aa96893f8eb9a3b03e9f7e0f3",
+  "barcode": "4800016138546",
+  "name": "Granny Goose Tortillos Cheese Flavored Corn Snacks 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "1911c7ccb1b8ab84f8280d40c936a245a5b25f27",
+  "barcode": "4800092332111",
+  "name": "Happy Classic Adobong Mani 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "921b809b33ecc7a868ac3cdb145a68dfdc30a023",
+  "barcode": "4800092330667",
+  "name": "Happy Less Grease Peanuts BBQ Flavor 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "a23fe9c97995729c698a859ff4d8ee20d2c6de70",
+  "barcode": "4800092330292",
+  "name": "Happy Less Grease Peanuts with Real Garlic Chips",
+  "category": "Snacks"
+ },
+ {
+  "id": "48aae4bf11ca279bcd224e7855e6024ee1f45aad",
+  "barcode": "4800092333262",
+  "name": "Hi-Ho  cracker nuts sweet chili 160 g",
+  "category": "Snacks"
+ },
+ {
+  "id": "b75b3abd8ead0569f633b62f635cd9d133f2f6c3",
+  "barcode": "4800092331626",
+  "name": "Hi-Ho BBQ 30g",
+  "category": "Snacks"
+ },
+ {
+  "id": "bedbbaaba536f3b86589a799943b243f8c3a1eed",
+  "barcode": "4800092332050",
+  "name": "Hi-Ho Crunchy cracker snacks Sweet Chili Flavor 70g",
+  "category": "Snacks"
+ },
+ {
+  "id": "cb9214aeaed4b4eb049d42a233e6922682435f4b",
+  "barcode": "4800092333255",
+  "name": "Hi-Ho Crunchy cracker snaks BBQ Flavor 160g",
+  "category": "Snacks"
+ },
+ {
+  "id": "6fb639650d87a1cce8c3ef7e17c33be664ad552a",
+  "barcode": "4800016627279",
+  "name": "Jack 'n Jill Berry Knots Strawberry cream coated Pretzels 28g",
+  "category": "Snacks"
+ },
+ {
+  "id": "221c2696d4fb4b368853bff49b3c3cd28d73def4",
+  "barcode": "4800016115257",
+  "name": "Jack 'n Jill Chik'n Skin ni Mang Juan 70g",
+  "category": "Snacks"
+ },
+ {
+  "id": "1194d675c61bf886e1bd9ba6616519c2a833c032",
+  "barcode": "4800016641503",
+  "name": "Jack 'n Jill Chippy Blue 110g",
+  "category": "Snacks"
+ },
+ {
+  "id": "42d86b521c053a3a8ee13c512b6d7e6de2d43f17",
+  "barcode": "4800016641008",
+  "name": "Jack 'n Jill Chippy Chippy Chili&Cheese Flavor 27g",
+  "category": "Snacks"
+ },
+ {
+  "id": "46a1ec50555c5611e8df759f10ea265fc7ba6b5e",
+  "barcode": "4800016643095",
+  "name": "Jack 'n Jill Chippy Red 110g",
+  "category": "Snacks"
+ },
+ {
+  "id": "8a1df8f2629dbee3d2083439e12108c74c3e5721",
+  "barcode": "4800016677342",
+  "name": "Jack 'n Jill Kropek ni Mang Juan Spicy Fried Pusit Flavored kropek 80g",
+  "category": "Snacks"
+ },
+ {
+  "id": "db72c0be3d5ac56efcc4ea02359462926f0981f4",
+  "barcode": "4800016110542",
+  "name": "Jack 'n Jill Mang Juan Chicharron Suka't Sili 26g",
+  "category": "Snacks"
+ },
+ {
+  "id": "4d67c4fbbb0778603baadece459404f13fb24bfd",
+  "barcode": "4800016110528",
+  "name": "Jack 'n Jill Mang Juan Chicharron Suka't Sili 90g",
+  "category": "Snacks"
+ },
+ {
+  "id": "97506bed133fa270e56edab8b30943ac2def49fb",
+  "barcode": "4800016110535",
+  "name": "Jack 'n Jill Mang Juan Chicharron Sukang Paombong 26g",
+  "category": "Snacks"
+ },
+ {
+  "id": "a254600088727b24caede5947af4f42dcf1e6268",
+  "barcode": "4800016110511",
+  "name": "Jack 'n Jill Mang Juan Chicharron Sukang Paombong 90g",
+  "category": "Snacks"
+ },
+ {
+  "id": "ce4076a393887b83242ff7834ccc3d7815f803b3",
+  "barcode": "4800016115011",
+  "name": "Jack 'n Jill Mang Juan Chicken Skin 17g",
+  "category": "Snacks"
+ },
+ {
+  "id": "e4176cd26e5c1c586835dfb8a88a0dea15ce6840",
+  "barcode": "4800016663802",
+  "name": "Jack 'n Jill Nova Country Cheddar 40g",
+  "category": "Snacks"
+ },
+ {
+  "id": "81b4f79a83e098c238363ba244ffa09ba50e717c",
+  "barcode": "4800016663505",
+  "name": "Jack 'n Jill Nova Country Cheddar Flavor 78g",
+  "category": "Snacks"
+ },
+ {
+  "id": "c35bd132689e0dbf08e6789975afacff2df26e2d",
+  "barcode": "4800016604232",
+  "name": "Jack 'n Jill Nova Homestyle BBQ Flavor 78g",
+  "category": "Snacks"
+ },
+ {
+  "id": "eff3880ed6d1d38f1f45a91363f9729dff74f743",
+  "barcode": "4800016666247",
+  "name": "Jack 'n Jill Nova Sweet Chili 40g",
+  "category": "Snacks"
+ },
+ {
+  "id": "a41fecf3e24cfd804ec5221b8408ca7f4389638c",
+  "barcode": "4800016666230",
+  "name": "Jack 'n Jill Nova Sweet Chili 78g",
+  "category": "Snacks"
+ },
+ {
+  "id": "373e37f99c96d7dab680bd139d7c9b5d79feaa22",
+  "barcode": "4800016633782",
+  "name": "Jack 'n Jill Piatos Roadhouse BBQ 40g",
+  "category": "Snacks"
+ },
+ {
+  "id": "de7a89e0219031cd9291290ff2f775aa0c1f6e65",
+  "barcode": "4800016644504",
+  "name": "Jack 'n Jill Piattos Cheese Flavored Potato Crisps 85g",
+  "category": "Snacks"
+ },
+ {
+  "id": "8f0865e50312b4583ac48c520074962d36c24377",
+  "barcode": "4800016633614",
+  "name": "Jack 'n Jill Piattos Nacho Pizza Flavored Potato Crisps 85g",
+  "category": "Snacks"
+ },
+ {
+  "id": "7b7ed53e02a1635bbd34b9d36345f7fcaab994e1",
+  "barcode": "4800016633799",
+  "name": "Jack 'n Jill Piattos Roadhouse barbecue Flavored Potato Crisps 85g",
+  "category": "Snacks"
+ },
+ {
+  "id": "0570a6629d97e3886cd8d14a7b9668a162fd311f",
+  "barcode": "4800016635250",
+  "name": "Jack 'n Jill Pic-A BBQ Overload 90g",
+  "category": "Snacks"
+ },
+ {
+  "id": "afe84e04c28a7f03e1435bbf4027f84967f694ab",
+  "barcode": "4800016622588",
+  "name": "Jack 'n Jill Pic-A BBQ Overload Snack mix 180g",
+  "category": "Snacks"
+ },
+ {
+  "id": "9b2ec570da44f3ad98b4e73dcd3173e6d2684333",
+  "barcode": "4800016622571",
+  "name": "Jack 'n Jill Pic-A Ultimate cheddar cheese Snack Mix 180g",
+  "category": "Snacks"
+ },
+ {
+  "id": "d648f23cf861132361a3f282651ff2e967b5465d",
+  "barcode": "4800016635243",
+  "name": "Jack 'n Jill Pic-a Ultimate Cheddar Cheese Snack Mix 90g",
+  "category": "Snacks"
+ },
+ {
+  "id": "908b6d5971c2de3e32875af9e6090cd9786269d3",
+  "barcode": "4800016622526",
+  "name": "Jack 'n Jill Potato Chips Classic Barbecue Flavor 60g",
+  "category": "Snacks"
+ },
+ {
+  "id": "099c272904a1c75b26ad0af94f2673015390b56d",
+  "barcode": "4800016603297",
+  "name": "Jack 'n Jill Potato Chips Vcut Onion and Garlic Flavor 60g",
+  "category": "Snacks"
+ },
+ {
+  "id": "f37aa35ff1f7e6ffb1c6e7ccafe00a87e21aabae",
+  "barcode": "4800016625534",
+  "name": "Jack 'n Jill Potato Chips Vcut Spicy Barbecue Flavor 60g",
+  "category": "Snacks"
+ },
+ {
+  "id": "48a275edeaa3bf28d97bc0952a4b0bc9e922306d",
+  "barcode": "4800016661006",
+  "name": "Jack 'n Jill Roller Coaster potato Rings Cheddar Cheese Flavor  24g",
+  "category": "Snacks"
+ },
+ {
+  "id": "2b78e3338ed072ea72e90f1aaf727bf45f95cd9f",
+  "barcode": "4800016652127",
+  "name": "Jack 'n Jill Tostillas Nacho Cheese Flavor 32g",
+  "category": "Snacks"
+ },
+ {
+  "id": "31e90675b2f03beafd3b40d81c8327a8d512b407",
+  "barcode": "4800016652134",
+  "name": "Jack 'n Jill Tostillas Nacho Cheese Flavor 72g",
+  "category": "Snacks"
+ },
+ {
+  "id": "675a823957e3499af48ddaa6e7cee128856c9f72",
+  "barcode": "4800092660047",
+  "name": "Jumpee Cream Filled snacks Chocolate Flavor 35g",
+  "category": "Snacks"
+ },
+ {
+  "id": "5f9d30e44904cf0ed7bf639119f23ecc8ae1a87e",
+  "barcode": "4800216125735",
+  "name": "Leslie's Cheezy Corn Crunch Cheddar Jalapeno Flavor 70g",
+  "category": "Snacks"
+ },
+ {
+  "id": "7ecbbf7aac442ad8717cf855a2d6d15c3eb48341",
+  "barcode": "4800216121058",
+  "name": "Leslie's Cheezy Corn Crunch Outrageously Cheesy! ",
+  "category": "Snacks"
+ },
+ {
+  "id": "6b6a41112a11bc1b98c6c2c516833371599e79b8",
+  "barcode": "4800216121911",
+  "name": "Leslie's Cheezy Corn Crunch Red Hot Outrageously Spicy and Cheesy 22g",
+  "category": "Snacks"
+ },
+ {
+  "id": "c8cee11d2eb315f7ef723da585bada01d45e1733",
+  "barcode": "4800216122437",
+  "name": "Leslie's Cheezy Corn Crunch Red Hot! Outrageously Spicy and Cheesy!",
+  "category": "Snacks"
+ },
+ {
+  "id": "5962373569b1deb46c2ca5ce35cf7a71d263a459",
+  "barcode": "4800216125704",
+  "name": "Leslie's Cheezy Corn Crunch Spicy Chicken bulalo Wings 70g",
+  "category": "Snacks"
+ },
+ {
+  "id": "1064d9028de80ffecfc75fd0468274e7bd8b5f22",
+  "barcode": "4800216120013",
+  "name": "Leslie's Cover Chips Cheese 24g",
+  "category": "Snacks"
+ },
+ {
+  "id": "08c4c3645069d46b42364456bde7b6865f5d427b",
+  "barcode": "4800216110236",
+  "name": "Leslie's Nacho BBQ Corn Chips 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "32072e25c776983889f3f49dd1e6176e3ef0bde6",
+  "barcode": "4800523443416",
+  "name": "Loaded White Choco Filled Snack 32g",
+  "category": "Snacks"
+ },
+ {
+  "id": "cba49056b5692a09c34ab7f93c161f0a70520ec4",
+  "barcode": "6920311012612",
+  "name": "LoL Lollipop",
+  "category": "Snacks"
+ },
+ {
+  "id": "dab354cd7151061defa56a884aaa5e1b2100805b",
+  "barcode": "4800029830529",
+  "name": "Mello marshmallow 9g",
+  "category": "Snacks"
+ },
+ {
+  "id": "a27bac53b1fba761f1324951663f400f32793e98",
+  "barcode": "4800523220802",
+  "name": "Moby Caramel Puffs 25g",
+  "category": "Snacks"
+ },
+ {
+  "id": "a58b9582a60b30bd4c1e9a097d24b82cf6f4750e",
+  "barcode": "4800523220987",
+  "name": "Moby Caramel Puffs 60g",
+  "category": "Snacks"
+ },
+ {
+  "id": "726015503e442a1debc601e63d747adee4d25322",
+  "barcode": "4800194173681",
+  "name": "Oishi Bread Pan Buttered Toast Flavor 42g",
+  "category": "Snacks"
+ },
+ {
+  "id": "fa9aa5fc14abcd3c85c90b999bff6a7276212641",
+  "barcode": "4800194173223",
+  "name": "Oishi Bread Pan Cheese & Onion Flavor 42g",
+  "category": "Snacks"
+ },
+ {
+  "id": "6d97c4ae89c1386bdb429d869fe9a5170e64a9bb",
+  "barcode": "4800194153225",
+  "name": "Oishi Bread Pan Cheese&Onion Flavor 24g",
+  "category": "Snacks"
+ },
+ {
+  "id": "f348e072f8e4afd9097fe6c291107cde9aefee93",
+  "barcode": "4800194105972",
+  "name": "Oishi Caramel Popcorn 60g",
+  "category": "Snacks"
+ },
+ {
+  "id": "57382f4c78ce6111cd7f1d3e4f93ab0e6a2181d6",
+  "barcode": "4800194136648",
+  "name": "Oishi Fishda Fish Kropek 22g",
+  "category": "Snacks"
+ },
+ {
+  "id": "9968713ac86d9475a8d20eed9ec21f2111a6b1c9",
+  "barcode": "4800194177092",
+  "name": "Oishi Kirei Yummy Flakes Shrimp Flavor 60g",
+  "category": "Snacks"
+ },
+ {
+  "id": "ea5c780b2aa9a00c578698660cf97460ea6040f4",
+  "barcode": "4800194101134",
+  "name": "Oishi Ribbed Cracklings in Old Fashioned Salt&Vinegar 50g",
+  "category": "Snacks"
+ },
+ {
+  "id": "0767d9a9f3fb57361b4e5be9901773030bfbd507",
+  "barcode": "897399001028",
+  "name": "Oishi Ribbed Cracklings in Old Fashioned Salt&Vinegar 90g",
+  "category": "Snacks"
+ },
+ {
+  "id": "0a42f63b11928f4cdcef9ccc10f57530c1e79387",
+  "barcode": "4800194115421",
+  "name": "Oishi Ridges Potato Chips Onion&Garlic Flavor 60g",
+  "category": "Snacks"
+ },
+ {
+  "id": "a5b514eeea6cda2580c30b21faa3be1d2c3a993e",
+  "barcode": "4800523220048",
+  "name": "PeeWee Sizzling BBQ 60g",
+  "category": "Snacks"
+ },
+ {
+  "id": "506656f1105d76032465e0557c1bffa4dc2a5cd3",
+  "barcode": "4800016644801",
+  "name": "Piatos Cheese 40g",
+  "category": "Snacks"
+ },
+ {
+  "id": "e8b444e8e18db6ea7342d1b5d0a957721cb7e29c",
+  "barcode": "4800016633621",
+  "name": "Piatos Nacho Pizza 40g",
+  "category": "Snacks"
+ },
+ {
+  "id": "be66560658ad7e371be6b20abbd1202882066865",
+  "barcode": "4800016665271",
+  "name": "Piatos Roast Beef 40g",
+  "category": "Snacks"
+ },
+ {
+  "id": "4b2fd648fe2cd378302d8d35d71122bda1bc1995",
+  "barcode": "4800016671807",
+  "name": "Piatos Sour Cream 40g",
+  "category": "Snacks"
+ },
+ {
+  "id": "d623d65d4ee24a9056649ccc76dde8043a0b191f",
+  "barcode": "4801688103511",
+  "name": "Regent Cheese Ring Cheese Flavored Snack 60g",
+  "category": "Snacks"
+ },
+ {
+  "id": "177f806947117c2c2543075623323ca8838e1be1",
+  "barcode": "4801688108318",
+  "name": "Regent Tempura Shrimp Flavored Snack 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "4584049aa6654ebf580f8ed7ff6b3a1d26985931",
+  "barcode": "4806506704048",
+  "name": "Sofee Assorted Jelly",
+  "category": "Snacks"
+ },
+ {
+  "id": "9be91730f8bb4bc62828852c0b29757b3ebfde6f",
+  "barcode": "4800166142288",
+  "name": "Stick-O Chocolate Wafer Stick 850g",
+  "category": "Snacks"
+ },
+ {
+  "id": "8ad893fd150b51f156e7d8ac36072dae306ae8a8",
+  "barcode": "4800523440316",
+  "name": "Tomi Super Sweet Corn Flavored Corn Chips 110g",
+  "category": "Snacks"
+ },
+ {
+  "id": "a3776a6b7e8ed18ae042e1e3ce4d420da1dc3528",
+  "barcode": "4800016138577",
+  "name": "Tortillos Chili Flavored Corn Snacks 100g",
+  "category": "Snacks"
+ },
+ {
+  "id": "425784ee6217493cb4cb7ef55ccda9e2ac0d3d00",
+  "barcode": "4800016603259",
+  "name": "V-Cut Potato Chips Cheese Flavor 25g",
+  "category": "Snacks"
+ },
+ {
+  "id": "7adfe8635f49fe350c02fdc6eed7410b62cae5b6",
+  "barcode": "4800016622533",
+  "name": "V-Cut Potato Chips Spicy BBQ Flavor 25g",
+  "category": "Snacks"
+ },
+ {
+  "id": "823730a3e24b1cb3326152c0d9050811f20cb074",
+  "barcode": "4801958146002",
+  "name": "Ajinomoto umami seasoning",
+  "category": "Spices"
+ },
+ {
+  "id": "d298b25dad3e90b328b6eb5c0f595b7a6d23759d",
+  "barcode": "9780422160094",
+  "name": "Coco Pearl Annatto Atsuete 50g",
+  "category": "Spices"
+ },
+ {
+  "id": "fd44a83480e681839c8915e295b67fcc4dda57a5",
+  "barcode": "9780422160025",
+  "name": "Coco Pearl Paprika Powder 50g",
+  "category": "Spices"
+ },
+ {
+  "id": "b91ae68243744a0ad5522ec23af11fe273e8023d",
+  "barcode": "4801958675007",
+  "name": "Crispy Fry Fish 1kg",
+  "category": "Spices"
+ },
+ {
+  "id": "db2fcb37226b325ca6a3b1cdbe40bb80923f0e32",
+  "barcode": "4801958393109",
+  "name": "Crispy Fry Garlic 1kg",
+  "category": "Spices"
+ },
+ {
+  "id": "ff804f6631268d5562c4c6637b3d85d05315c1e3",
+  "barcode": "4801958460009",
+  "name": "Crispy Fry Original 1/2kg",
+  "category": "Spices"
+ },
+ {
+  "id": "7a75c5dd0edae49db123b05bb7fe4e9a50e64d18",
+  "barcode": "4801958390108",
+  "name": "Crispy Fry Original 1kg",
+  "category": "Spices"
+ },
+ {
+  "id": "694acbb2c06622e5c022806d4150d5578b0d2736",
+  "barcode": "4801958391105",
+  "name": "Crispy Fry Spicy 1kg",
+  "category": "Spices"
+ },
+ {
+  "id": "f38118fc6dded790ae4207d08e3ee12aee3290fe",
+  "barcode": "4801958846001",
+  "name": "Ginisa Mix",
+  "category": "Spices"
+ },
+ {
+  "id": "347d1dc557d125446af8f0462ca60a91fecdbd3f",
+  "barcode": "4800888602732",
+  "name": "Knorr Cubes Beef",
+  "category": "Spices"
+ },
+ {
+  "id": "1e4ec3fe87011d631221ca616b4fec20a8cc4183",
+  "barcode": "4800888602718",
+  "name": "Knorr Cubes Chicken",
+  "category": "Spices"
+ },
+ {
+  "id": "000b25af2d55cb88a86386698bbac390428899ed",
+  "barcode": "4800888602725",
+  "name": "Knorr Cubes Pork",
+  "category": "Spices"
+ },
+ {
+  "id": "8183c9326ca995f62b0048c7224581f2d3ea31db",
+  "barcode": "4800888603371",
+  "name": "Knorr Ginataang Gulay 29g",
+  "category": "Spices"
+ },
+ {
+  "id": "f523742d5299263a65ea28a5a55dfc5a494eef47",
+  "barcode": "4800888603364",
+  "name": "Knorr Ginataang Gulay 40g",
+  "category": "Spices"
+ },
+ {
+  "id": "e2076cb4002b575c40f0cc04f463ecf3ea512990",
+  "barcode": "4800888600790",
+  "name": "Knorr Sinigang Original 22g",
+  "category": "Spices"
+ },
+ {
+  "id": "646dac34d8c75f3c97ee0665c2bf2800aeecdeb0",
+  "barcode": "4800888600806",
+  "name": "Knorr Sinigang Original 44g",
+  "category": "Spices"
+ },
+ {
+  "id": "69613118916457d950b7eb04da2ae6b5b4022c75",
+  "barcode": "4808680652146",
+  "name": "Knorr with Gabi 22g",
+  "category": "Spices"
+ },
+ {
+  "id": "fb4bc519f6f2081a3060fb3e1c7a5a9c0ce2ed85",
+  "barcode": "4800888602251",
+  "name": "Knorr with Gabi 44g",
+  "category": "Spices"
+ },
+ {
+  "id": "584225cb9c144bf1293566ebd808a3513cf24567",
+  "barcode": "48025522",
+  "name": "Magic Sarap all-in-one seasoning 8g",
+  "category": "Spices"
+ },
+ {
+  "id": "db5d4a1885931298ff7eb754b61ba0190ec1e0da",
+  "barcode": "025407803603",
+  "name": "Mama Sita's Caldereta Spicy sauce mix 50g",
+  "category": "Spices"
+ },
+ {
+  "id": "93a27fdf4ec3c80ee75389c5dc8c641ecb85733b",
+  "barcode": "025407803313",
+  "name": "Mama Sita's Kare-Kare Mix Peanut sauce mix 57g",
+  "category": "Spices"
+ },
+ {
+  "id": "69dbe266137c020750d002776667446824d8baa4",
+  "barcode": "025407805201",
+  "name": "Mama Sita's Menudo/Afritada Meat stew mix 30g",
+  "category": "Spices"
+ },
+ {
+  "id": "2562162e2c5915d306e2a6acd78e5032c8132dab",
+  "barcode": "025407806680",
+  "name": "Mama Sita's Palabok 57g",
+  "category": "Spices"
+ },
+ {
+  "id": "770191965f45ea3730a57053a2b241f85f1bfa06",
+  "barcode": "4801958410004",
+  "name": "Tasty Boy Regular 1kg",
+  "category": "Spices"
+ },
+ {
+  "id": "dcb85c96490e2654af0496f63c99497661246604",
+  "barcode": "4801668607831",
+  "name": "UFC Fun Chow Rice Mix Meaty Yang Chow",
+  "category": "Spices"
+ },
+ {
+  "id": "e445548bc286ca3cb3c1af23ca5874cccdaf75c5",
+  "barcode": "4801668607848",
+  "name": "UFC Fun Chow Rice Mix Seafood",
+  "category": "Spices"
+ }
+]
